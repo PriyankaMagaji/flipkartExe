@@ -1,0 +1,1171 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic [ref=e7]:
+    - generic [ref=e9]:
+      - link "Flipkart" [ref=e10] [cursor=pointer]:
+        - /url: /
+        - img "Flipkart" [ref=e11] [cursor=pointer]
+      - link "Explore Plus" [ref=e12] [cursor=pointer]:
+        - /url: /plus
+        - text: Explore
+        - generic [ref=e13] [cursor=pointer]: Plus
+        - img [ref=e14] [cursor=pointer]
+    - generic [ref=e17]:
+      - textbox "Search for products, brands and more" [ref=e19]: iPhone 14
+      - button [ref=e20] [cursor=pointer]:
+        - img [ref=e21] [cursor=pointer]
+    - link "Login" [ref=e29] [cursor=pointer]:
+      - /url: /account/login?ret=/search%3Fq%3DiPhone%2B14%26otracker%3Dsearch%26otracker1%3Dsearch%26marketplace%3DFLIPKART%26as-show%3Doff%26as%3Doff%26p%255B%255D%3Dfacets.brand%25255B%25255D%253DApple
+    - link "Become a Seller" [ref=e31] [cursor=pointer]:
+      - /url: https://seller.flipkart.com/sell-online/?utm_source=fkwebsite&utm_medium=websitedirect
+      - generic [ref=e32] [cursor=pointer]: Become a Seller
+    - generic [ref=e34] [cursor=pointer]:
+      - generic [ref=e37] [cursor=pointer]: More
+      - img [ref=e38] [cursor=pointer]
+    - link "Cart" [ref=e43] [cursor=pointer]:
+      - /url: /viewcart?exploreMode=true&preference=FLIPKART
+      - img [ref=e44] [cursor=pointer]
+      - generic [ref=e46] [cursor=pointer]: Cart
+  - generic [ref=e51]:
+    - generic [ref=e52] [cursor=pointer]:
+      - text: Electronics
+      - img [ref=e53] [cursor=pointer]
+    - generic [ref=e55] [cursor=pointer]:
+      - text: TVs & Appliances
+      - img [ref=e56] [cursor=pointer]
+    - generic [ref=e58] [cursor=pointer]:
+      - text: Men
+      - img [ref=e59] [cursor=pointer]
+    - generic [ref=e61] [cursor=pointer]:
+      - text: Women
+      - img [ref=e62] [cursor=pointer]
+    - generic [ref=e64] [cursor=pointer]:
+      - text: Baby & Kids
+      - img [ref=e65] [cursor=pointer]
+    - generic [ref=e67] [cursor=pointer]:
+      - text: Home & Furniture
+      - img [ref=e68] [cursor=pointer]
+    - generic [ref=e70] [cursor=pointer]:
+      - text: Sports, Books & More
+      - img [ref=e71] [cursor=pointer]
+    - link "Flights" [ref=e73] [cursor=pointer]:
+      - /url: /travel/flights?otracker=nmenu_Flights
+    - link "Offer Zone" [ref=e74] [cursor=pointer]:
+      - /url: /offers-list/top-deals?screen=dynamic&pk=themeViews%3DDT-OMU-A2%3ADT-OMU~widgetType%3DdealCard~contentType%3Dneo&otracker=nmenu_offer-zone
+  - generic [ref=e76]:
+    - generic [ref=e78]:
+      - generic [ref=e80]:
+        - generic [ref=e81]:
+          - generic [ref=e82]:
+            - generic [ref=e84]: Filters
+            - generic [ref=e86] [cursor=pointer]: Clear all
+          - generic [ref=e87]:
+            - generic [ref=e89] [cursor=pointer]:
+              - generic [ref=e90] [cursor=pointer]: ✕
+              - generic [ref=e91] [cursor=pointer]: Apple
+            - generic [ref=e93] [cursor=pointer]: Show more
+        - generic [ref=e95]:
+          - generic [ref=e97]: CATEGORIES
+          - generic [ref=e99]:
+            - img [ref=e101] [cursor=pointer]
+            - link "Mobiles & Accessories" [ref=e103] [cursor=pointer]:
+              - /url: /mobiles-accessories/pr?sid=tyy&q=iPhone+14&p[]=facets.brand%255B%255D%3DApple&otracker=categorytree
+          - generic [ref=e105]:
+            - img [ref=e107] [cursor=pointer]
+            - link "Mobiles" [ref=e109] [cursor=pointer]:
+              - /url: /mobiles/pr?sid=tyy,4io&q=iPhone+14&p[]=facets.brand%255B%255D%3DApple&otracker=categorytree
+        - generic [ref=e111] [cursor=pointer]:
+          - generic [ref=e112] [cursor=pointer]: Network Type
+          - img [ref=e113] [cursor=pointer]
+        - generic [ref=e115]:
+          - generic [ref=e116] [cursor=pointer]:
+            - generic [ref=e117] [cursor=pointer]: Offers
+            - img [ref=e118] [cursor=pointer]
+          - generic [ref=e121]:
+            - generic [ref=e126] [cursor=pointer]: Special Price
+            - generic [ref=e131] [cursor=pointer]: Buy More, Save More
+            - generic [ref=e136] [cursor=pointer]: No Cost EMI
+        - generic [ref=e137]:
+          - generic [ref=e140]: Price
+          - generic [ref=e152]:
+            - generic [ref=e153]: .
+            - generic [ref=e154]: .
+            - generic [ref=e155]: .
+            - generic [ref=e156]: .
+            - generic [ref=e157]: .
+            - generic: .
+          - generic [ref=e158]:
+            - combobox [ref=e160]:
+              - option "Min" [selected]
+              - option "₹10000"
+              - option "₹15000"
+              - option "₹20000"
+              - option "₹30000"
+            - generic [ref=e161]: to
+            - combobox [ref=e163]:
+              - option "₹10000"
+              - option "₹15000"
+              - option "₹20000"
+              - option "₹30000"
+              - option "₹30000+" [selected]
+        - generic [ref=e164]:
+          - img [ref=e169] [cursor=pointer]
+          - generic [ref=e171] [cursor=pointer]: "?"
+        - generic [ref=e172]:
+          - generic [ref=e173] [cursor=pointer]:
+            - generic [ref=e174] [cursor=pointer]: Brand
+            - img [ref=e175] [cursor=pointer]
+          - generic [ref=e178]:
+            - generic [ref=e179] [cursor=pointer]:
+              - generic [ref=e180] [cursor=pointer]: ✕
+              - generic [ref=e182] [cursor=pointer]: Clear all
+            - generic [ref=e187] [cursor=pointer]: Apple
+            - generic [ref=e192] [cursor=pointer]: MOTOROLA
+            - generic [ref=e197] [cursor=pointer]: Infinix
+            - generic [ref=e202] [cursor=pointer]: POCO
+            - generic [ref=e207] [cursor=pointer]: realme
+            - generic [ref=e212] [cursor=pointer]: IAIR
+            - generic [ref=e217] [cursor=pointer]: Samsung
+            - generic [ref=e222] [cursor=pointer]: OnePlus
+            - generic [ref=e227] [cursor=pointer]: HOTLINE
+        - generic [ref=e229] [cursor=pointer]:
+          - generic [ref=e230] [cursor=pointer]: Availability
+          - img [ref=e231] [cursor=pointer]
+        - generic [ref=e233]:
+          - generic [ref=e234] [cursor=pointer]:
+            - generic [ref=e235] [cursor=pointer]: Customer Ratings
+            - img [ref=e236] [cursor=pointer]
+          - generic [ref=e239]:
+            - generic [ref=e244] [cursor=pointer]: 4★ & above
+            - generic [ref=e249] [cursor=pointer]: 3★ & above
+        - generic [ref=e251] [cursor=pointer]:
+          - generic [ref=e252] [cursor=pointer]: GST Invoice Available
+          - img [ref=e253] [cursor=pointer]
+        - generic [ref=e255]:
+          - generic [ref=e256] [cursor=pointer]:
+            - generic [ref=e257] [cursor=pointer]: RAM
+            - img [ref=e258] [cursor=pointer]
+          - generic [ref=e266] [cursor=pointer]: 1GB and Below
+        - generic [ref=e268] [cursor=pointer]:
+          - generic [ref=e269] [cursor=pointer]: Internal Storage
+          - img [ref=e270] [cursor=pointer]
+        - generic [ref=e273] [cursor=pointer]:
+          - generic [ref=e274] [cursor=pointer]: Battery Capacity
+          - img [ref=e275] [cursor=pointer]
+        - generic [ref=e278] [cursor=pointer]:
+          - generic [ref=e279] [cursor=pointer]: Screen Size
+          - img [ref=e280] [cursor=pointer]
+        - generic [ref=e283] [cursor=pointer]:
+          - generic [ref=e284] [cursor=pointer]: Primary Camera
+          - img [ref=e285] [cursor=pointer]
+        - generic [ref=e288] [cursor=pointer]:
+          - generic [ref=e289] [cursor=pointer]: Secondary Camera
+          - img [ref=e290] [cursor=pointer]
+        - generic [ref=e293] [cursor=pointer]:
+          - generic [ref=e294] [cursor=pointer]: Processor Brand
+          - img [ref=e295] [cursor=pointer]
+        - generic [ref=e298] [cursor=pointer]:
+          - generic [ref=e299] [cursor=pointer]: Speciality
+          - img [ref=e300] [cursor=pointer]
+        - generic [ref=e303] [cursor=pointer]:
+          - generic [ref=e304] [cursor=pointer]: Resolution Type
+          - img [ref=e305] [cursor=pointer]
+        - generic [ref=e308] [cursor=pointer]:
+          - generic [ref=e309] [cursor=pointer]: Operating System
+          - img [ref=e310] [cursor=pointer]
+        - generic [ref=e313] [cursor=pointer]:
+          - generic [ref=e314] [cursor=pointer]: Sim Type
+          - img [ref=e315] [cursor=pointer]
+        - generic [ref=e317]:
+          - generic [ref=e318] [cursor=pointer]:
+            - generic [ref=e319] [cursor=pointer]: Discount
+            - img [ref=e320] [cursor=pointer]
+          - generic [ref=e323]:
+            - generic [ref=e328] [cursor=pointer]: 30% or more
+            - generic [ref=e333] [cursor=pointer]: 20% or more
+            - generic [ref=e338] [cursor=pointer]: 10% or more
+            - generic [ref=e343] [cursor=pointer]: 50% or more
+            - generic [ref=e348] [cursor=pointer]: 40% or more
+        - generic [ref=e350] [cursor=pointer]:
+          - generic [ref=e351] [cursor=pointer]: Type
+          - img [ref=e352] [cursor=pointer]
+        - generic [ref=e355] [cursor=pointer]:
+          - generic [ref=e356] [cursor=pointer]: Clock Speed
+          - img [ref=e357] [cursor=pointer]
+        - generic [ref=e360] [cursor=pointer]:
+          - generic [ref=e361] [cursor=pointer]: Features
+          - img [ref=e362] [cursor=pointer]
+        - generic [ref=e365] [cursor=pointer]:
+          - generic [ref=e366] [cursor=pointer]: Number of Cores
+          - img [ref=e367] [cursor=pointer]
+      - link "Need help? Help me decide Buying Guide" [ref=e370] [cursor=pointer]:
+        - /url: /buying-guide/mobiles?sid=tyy,4io&otracker=bg_from_browse_lhs
+        - generic [ref=e372] [cursor=pointer]: Need help?
+        - generic [ref=e373] [cursor=pointer]:
+          - generic [ref=e374] [cursor=pointer]: Help me decide
+          - img [ref=e375] [cursor=pointer]
+        - img "Buying Guide" [ref=e377] [cursor=pointer]
+    - generic [ref=e378]:
+      - generic [ref=e381]:
+        - generic [ref=e382]:
+          - generic [ref=e383]:
+            - link "Home" [ref=e384] [cursor=pointer]:
+              - /url: /
+            - img [ref=e385]
+          - generic [ref=e387]:
+            - link "Mobiles & Accessories" [ref=e388] [cursor=pointer]:
+              - /url: /mobiles-accessories/pr?sid=tyy&marketplace=FLIPKART
+            - img [ref=e389]
+          - link "Mobiles" [ref=e392] [cursor=pointer]:
+            - /url: /mobiles/pr?sid=tyy,4io&marketplace=FLIPKART
+        - generic [ref=e393]:
+          - text: Showing 1 – 24 of 168 results for "
+          - generic [ref=e394]: iPhone 14
+          - text: "\""
+        - generic [ref=e395]:
+          - generic [ref=e396]: Sort By
+          - generic [ref=e397]: Relevance
+          - generic [ref=e398] [cursor=pointer]: Popularity
+          - generic [ref=e399] [cursor=pointer]: Price -- Low to High
+          - generic [ref=e400] [cursor=pointer]: Price -- High to Low
+          - generic [ref=e401] [cursor=pointer]: Newest First
+      - link "Bestseller Apple iPhone 14 (Starlight, 128 GB) Add to Compare Apple iPhone 14 (Starlight, 128 GB) 4.6 3,17,437 Ratings & 11,773 Reviews • 128 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 12MP + 12MP | 12MP Front Camera • A15 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹54,999 Only 2 left Upto ₹39,640 Off on Exchange" [active] [ref=e406] [cursor=pointer]:
+        - /url: /apple-iphone-14-starlight-128-gb/p/itm3485a56f6e676?pid=MOBGHWFHABH3G73H&lid=LSTMOBGHWFHABH3G73HZQVJOR&marketplace=FLIPKART&q=iPhone+14&store=tyy%2F4io&spotlightTagId=default_BestsellerId_tyy%2F4io&srno=s_1_1&otracker=search&otracker1=search&fm=Search&iid=88a07bc7-781b-4cc1-abc1-67451979e273.MOBGHWFHABH3G73H.SEARCH&ppt=sp&ppn=sp&ssid=6vqp1z3f740000001759305328513&qH=d36118758fc7c034
+        - generic [ref=e407] [cursor=pointer]: Bestseller
+        - generic [ref=e408] [cursor=pointer]:
+          - img "Apple iPhone 14 (Starlight, 128 GB)" [ref=e412] [cursor=pointer]
+          - generic [ref=e419] [cursor=pointer]: Add to Compare
+          - img [ref=e422] [cursor=pointer]
+        - generic [ref=e424] [cursor=pointer]:
+          - generic [ref=e425] [cursor=pointer]:
+            - generic [ref=e426] [cursor=pointer]: Apple iPhone 14 (Starlight, 128 GB)
+            - generic [ref=e427] [cursor=pointer]:
+              - generic [ref=e429] [cursor=pointer]:
+                - text: "4.6"
+                - img [ref=e430] [cursor=pointer]
+              - generic [ref=e432] [cursor=pointer]:
+                - generic [ref=e433] [cursor=pointer]: 3,17,437 Ratings
+                - generic [ref=e434] [cursor=pointer]: "&"
+                - generic [ref=e435] [cursor=pointer]: 11,773 Reviews
+            - list [ref=e437] [cursor=pointer]:
+              - listitem [ref=e438] [cursor=pointer]: • 128 GB ROM
+              - listitem [ref=e439] [cursor=pointer]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+              - listitem [ref=e440] [cursor=pointer]: • 12MP + 12MP | 12MP Front Camera
+              - listitem [ref=e441] [cursor=pointer]: • A15 Bionic Chip, 6 Core Processor Processor
+              - listitem [ref=e442] [cursor=pointer]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+          - generic [ref=e443] [cursor=pointer]:
+            - generic [ref=e446] [cursor=pointer]: ₹54,999
+            - img [ref=e448] [cursor=pointer]
+            - generic [ref=e451] [cursor=pointer]: Only 2 left
+            - generic [ref=e453] [cursor=pointer]:
+              - generic [ref=e454] [cursor=pointer]: Upto
+              - generic [ref=e455] [cursor=pointer]: ₹39,640
+              - generic [ref=e456] [cursor=pointer]: Off on Exchange
+      - link "Apple iPhone 14 (Midnight, 128 GB) Add to Compare Apple iPhone 14 (Midnight, 128 GB) 4.6 3,17,437 Ratings & 11,773 Reviews • 128 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 12MP + 12MP | 12MP Front Camera • A15 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹54,999 Upto ₹39,640 Off on Exchange Bank Offer" [ref=e461] [cursor=pointer]:
+        - /url: /apple-iphone-14-midnight-128-gb/p/itm9e6293c322a84?pid=MOBGHWFHECFVMDCX&lid=LSTMOBGHWFHECFVMDCX4YXZJC&marketplace=FLIPKART&q=iPhone+14&store=tyy%2F4io&srno=s_1_2&otracker=search&otracker1=search&fm=Search&iid=88a07bc7-781b-4cc1-abc1-67451979e273.MOBGHWFHECFVMDCX.SEARCH&ppt=sp&ppn=sp&ssid=6vqp1z3f740000001759305328513&qH=d36118758fc7c034
+        - generic [ref=e462] [cursor=pointer]:
+          - img "Apple iPhone 14 (Midnight, 128 GB)" [ref=e466] [cursor=pointer]
+          - generic [ref=e473] [cursor=pointer]: Add to Compare
+          - img [ref=e476] [cursor=pointer]
+        - generic [ref=e478] [cursor=pointer]:
+          - generic [ref=e479] [cursor=pointer]:
+            - generic [ref=e480] [cursor=pointer]: Apple iPhone 14 (Midnight, 128 GB)
+            - generic [ref=e481] [cursor=pointer]:
+              - generic [ref=e483] [cursor=pointer]:
+                - text: "4.6"
+                - img [ref=e484] [cursor=pointer]
+              - generic [ref=e486] [cursor=pointer]:
+                - generic [ref=e487] [cursor=pointer]: 3,17,437 Ratings
+                - generic [ref=e488] [cursor=pointer]: "&"
+                - generic [ref=e489] [cursor=pointer]: 11,773 Reviews
+            - list [ref=e491] [cursor=pointer]:
+              - listitem [ref=e492] [cursor=pointer]: • 128 GB ROM
+              - listitem [ref=e493] [cursor=pointer]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+              - listitem [ref=e494] [cursor=pointer]: • 12MP + 12MP | 12MP Front Camera
+              - listitem [ref=e495] [cursor=pointer]: • A15 Bionic Chip, 6 Core Processor Processor
+              - listitem [ref=e496] [cursor=pointer]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+          - generic [ref=e497] [cursor=pointer]:
+            - generic [ref=e500] [cursor=pointer]: ₹54,999
+            - img [ref=e502] [cursor=pointer]
+            - generic [ref=e504] [cursor=pointer]:
+              - generic [ref=e505] [cursor=pointer]: Upto
+              - generic [ref=e506] [cursor=pointer]: ₹39,640
+              - generic [ref=e507] [cursor=pointer]: Off on Exchange
+            - generic [ref=e510] [cursor=pointer]: Bank Offer
+      - link "Apple iPhone 14 (Blue, 128 GB) Add to Compare Apple iPhone 14 (Blue, 128 GB) 4.6 3,17,437 Ratings & 11,773 Reviews • 128 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 12MP + 12MP | 12MP Front Camera • A15 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹54,999 Upto ₹39,640 Off on Exchange Bank Offer" [ref=e515] [cursor=pointer]:
+        - /url: /apple-iphone-14-blue-128-gb/p/itmdb77f40da6b6d?pid=MOBGHWFHSV7GUFWA&lid=LSTMOBGHWFHSV7GUFWAXI50I1&marketplace=FLIPKART&q=iPhone+14&store=tyy%2F4io&srno=s_1_3&otracker=search&otracker1=search&fm=Search&iid=88a07bc7-781b-4cc1-abc1-67451979e273.MOBGHWFHSV7GUFWA.SEARCH&ppt=sp&ppn=sp&ssid=6vqp1z3f740000001759305328513&qH=d36118758fc7c034
+        - generic [ref=e516] [cursor=pointer]:
+          - img "Apple iPhone 14 (Blue, 128 GB)" [ref=e520] [cursor=pointer]
+          - generic [ref=e527] [cursor=pointer]: Add to Compare
+          - img [ref=e530] [cursor=pointer]
+        - generic [ref=e532] [cursor=pointer]:
+          - generic [ref=e533] [cursor=pointer]:
+            - generic [ref=e534] [cursor=pointer]: Apple iPhone 14 (Blue, 128 GB)
+            - generic [ref=e535] [cursor=pointer]:
+              - generic [ref=e537] [cursor=pointer]:
+                - text: "4.6"
+                - img [ref=e538] [cursor=pointer]
+              - generic [ref=e540] [cursor=pointer]:
+                - generic [ref=e541] [cursor=pointer]: 3,17,437 Ratings
+                - generic [ref=e542] [cursor=pointer]: "&"
+                - generic [ref=e543] [cursor=pointer]: 11,773 Reviews
+            - list [ref=e545] [cursor=pointer]:
+              - listitem [ref=e546] [cursor=pointer]: • 128 GB ROM
+              - listitem [ref=e547] [cursor=pointer]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+              - listitem [ref=e548] [cursor=pointer]: • 12MP + 12MP | 12MP Front Camera
+              - listitem [ref=e549] [cursor=pointer]: • A15 Bionic Chip, 6 Core Processor Processor
+              - listitem [ref=e550] [cursor=pointer]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+          - generic [ref=e551] [cursor=pointer]:
+            - generic [ref=e554] [cursor=pointer]: ₹54,999
+            - img [ref=e556] [cursor=pointer]
+            - generic [ref=e558] [cursor=pointer]:
+              - generic [ref=e559] [cursor=pointer]: Upto
+              - generic [ref=e560] [cursor=pointer]: ₹39,640
+              - generic [ref=e561] [cursor=pointer]: Off on Exchange
+            - generic [ref=e564] [cursor=pointer]: Bank Offer
+      - link "Apple iPhone 14 (Midnight, 256 GB) Add to Compare Apple iPhone 14 (Midnight, 256 GB) 4.6 3,17,437 Ratings & 11,773 Reviews • 256 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 12MP + 12MP | 12MP Front Camera • A15 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹64,999 Upto ₹43,840 Off on Exchange Bank Offer" [ref=e569] [cursor=pointer]:
+        - /url: /apple-iphone-14-midnight-256-gb/p/itmdb32e3c997112?pid=MOBGHWFH4H3MMRAA&lid=LSTMOBGHWFH4H3MMRAAZD1M5E&marketplace=FLIPKART&q=iPhone+14&store=tyy%2F4io&srno=s_1_4&otracker=search&otracker1=search&fm=Search&iid=88a07bc7-781b-4cc1-abc1-67451979e273.MOBGHWFH4H3MMRAA.SEARCH&ppt=sp&ppn=sp&ssid=6vqp1z3f740000001759305328513&qH=d36118758fc7c034
+        - generic [ref=e570] [cursor=pointer]:
+          - img "Apple iPhone 14 (Midnight, 256 GB)" [ref=e574] [cursor=pointer]
+          - generic [ref=e581] [cursor=pointer]: Add to Compare
+          - img [ref=e584] [cursor=pointer]
+        - generic [ref=e586] [cursor=pointer]:
+          - generic [ref=e587] [cursor=pointer]:
+            - generic [ref=e588] [cursor=pointer]: Apple iPhone 14 (Midnight, 256 GB)
+            - generic [ref=e589] [cursor=pointer]:
+              - generic [ref=e591] [cursor=pointer]:
+                - text: "4.6"
+                - img [ref=e592] [cursor=pointer]
+              - generic [ref=e594] [cursor=pointer]:
+                - generic [ref=e595] [cursor=pointer]: 3,17,437 Ratings
+                - generic [ref=e596] [cursor=pointer]: "&"
+                - generic [ref=e597] [cursor=pointer]: 11,773 Reviews
+            - list [ref=e599] [cursor=pointer]:
+              - listitem [ref=e600] [cursor=pointer]: • 256 GB ROM
+              - listitem [ref=e601] [cursor=pointer]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+              - listitem [ref=e602] [cursor=pointer]: • 12MP + 12MP | 12MP Front Camera
+              - listitem [ref=e603] [cursor=pointer]: • A15 Bionic Chip, 6 Core Processor Processor
+              - listitem [ref=e604] [cursor=pointer]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+          - generic [ref=e605] [cursor=pointer]:
+            - generic [ref=e608] [cursor=pointer]: ₹64,999
+            - img [ref=e610] [cursor=pointer]
+            - generic [ref=e612] [cursor=pointer]:
+              - generic [ref=e613] [cursor=pointer]: Upto
+              - generic [ref=e614] [cursor=pointer]: ₹43,840
+              - generic [ref=e615] [cursor=pointer]: Off on Exchange
+            - generic [ref=e618] [cursor=pointer]: Bank Offer
+      - link "Apple iPhone 14 (Starlight, 256 GB) Add to Compare Apple iPhone 14 (Starlight, 256 GB) 4.6 3,17,437 Ratings & 11,773 Reviews • 256 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 12MP + 12MP | 12MP Front Camera • A15 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹64,999 Only 2 left Upto ₹43,840 Off on Exchange" [ref=e623] [cursor=pointer]:
+        - /url: /apple-iphone-14-starlight-256-gb/p/itmaeda15697bb79?pid=MOBGHWFHBJGZYRZC&lid=LSTMOBGHWFHBJGZYRZCUALABX&marketplace=FLIPKART&q=iPhone+14&store=tyy%2F4io&srno=s_1_5&otracker=search&otracker1=search&fm=Search&iid=88a07bc7-781b-4cc1-abc1-67451979e273.MOBGHWFHBJGZYRZC.SEARCH&ppt=sp&ppn=sp&ssid=6vqp1z3f740000001759305328513&qH=d36118758fc7c034
+        - generic [ref=e624] [cursor=pointer]:
+          - img "Apple iPhone 14 (Starlight, 256 GB)" [ref=e628] [cursor=pointer]
+          - generic [ref=e635] [cursor=pointer]: Add to Compare
+          - img [ref=e638] [cursor=pointer]
+        - generic [ref=e640] [cursor=pointer]:
+          - generic [ref=e641] [cursor=pointer]:
+            - generic [ref=e642] [cursor=pointer]: Apple iPhone 14 (Starlight, 256 GB)
+            - generic [ref=e643] [cursor=pointer]:
+              - generic [ref=e645] [cursor=pointer]:
+                - text: "4.6"
+                - img [ref=e646] [cursor=pointer]
+              - generic [ref=e648] [cursor=pointer]:
+                - generic [ref=e649] [cursor=pointer]: 3,17,437 Ratings
+                - generic [ref=e650] [cursor=pointer]: "&"
+                - generic [ref=e651] [cursor=pointer]: 11,773 Reviews
+            - list [ref=e653] [cursor=pointer]:
+              - listitem [ref=e654] [cursor=pointer]: • 256 GB ROM
+              - listitem [ref=e655] [cursor=pointer]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+              - listitem [ref=e656] [cursor=pointer]: • 12MP + 12MP | 12MP Front Camera
+              - listitem [ref=e657] [cursor=pointer]: • A15 Bionic Chip, 6 Core Processor Processor
+              - listitem [ref=e658] [cursor=pointer]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+          - generic [ref=e659] [cursor=pointer]:
+            - generic [ref=e662] [cursor=pointer]: ₹64,999
+            - img [ref=e664] [cursor=pointer]
+            - generic [ref=e667] [cursor=pointer]: Only 2 left
+            - generic [ref=e669] [cursor=pointer]:
+              - generic [ref=e670] [cursor=pointer]: Upto
+              - generic [ref=e671] [cursor=pointer]: ₹43,840
+              - generic [ref=e672] [cursor=pointer]: Off on Exchange
+      - link "Apple iPhone 14 (Blue, 256 GB) Add to Compare Apple iPhone 14 (Blue, 256 GB) 4.6 3,17,437 Ratings & 11,773 Reviews • 256 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 12MP + 12MP | 12MP Front Camera • A15 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹64,999 Upto ₹43,840 Off on Exchange Bank Offer" [ref=e677] [cursor=pointer]:
+        - /url: /apple-iphone-14-blue-256-gb/p/itm04dba659735c7?pid=MOBGHWFHD3XPKDPN&lid=LSTMOBGHWFHD3XPKDPNUH3TWL&marketplace=FLIPKART&q=iPhone+14&store=tyy%2F4io&srno=s_1_6&otracker=search&otracker1=search&fm=Search&iid=88a07bc7-781b-4cc1-abc1-67451979e273.MOBGHWFHD3XPKDPN.SEARCH&ppt=sp&ppn=sp&ssid=6vqp1z3f740000001759305328513&qH=d36118758fc7c034
+        - generic [ref=e678] [cursor=pointer]:
+          - img "Apple iPhone 14 (Blue, 256 GB)" [ref=e682] [cursor=pointer]
+          - generic [ref=e689] [cursor=pointer]: Add to Compare
+          - img [ref=e692] [cursor=pointer]
+        - generic [ref=e694] [cursor=pointer]:
+          - generic [ref=e695] [cursor=pointer]:
+            - generic [ref=e696] [cursor=pointer]: Apple iPhone 14 (Blue, 256 GB)
+            - generic [ref=e697] [cursor=pointer]:
+              - generic [ref=e699] [cursor=pointer]:
+                - text: "4.6"
+                - img [ref=e700] [cursor=pointer]
+              - generic [ref=e702] [cursor=pointer]:
+                - generic [ref=e703] [cursor=pointer]: 3,17,437 Ratings
+                - generic [ref=e704] [cursor=pointer]: "&"
+                - generic [ref=e705] [cursor=pointer]: 11,773 Reviews
+            - list [ref=e707] [cursor=pointer]:
+              - listitem [ref=e708] [cursor=pointer]: • 256 GB ROM
+              - listitem [ref=e709] [cursor=pointer]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+              - listitem [ref=e710] [cursor=pointer]: • 12MP + 12MP | 12MP Front Camera
+              - listitem [ref=e711] [cursor=pointer]: • A15 Bionic Chip, 6 Core Processor Processor
+              - listitem [ref=e712] [cursor=pointer]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+          - generic [ref=e713] [cursor=pointer]:
+            - generic [ref=e716] [cursor=pointer]: ₹64,999
+            - img [ref=e718] [cursor=pointer]
+            - generic [ref=e720] [cursor=pointer]:
+              - generic [ref=e721] [cursor=pointer]: Upto
+              - generic [ref=e722] [cursor=pointer]: ₹43,840
+              - generic [ref=e723] [cursor=pointer]: Off on Exchange
+            - generic [ref=e726] [cursor=pointer]: Bank Offer
+      - link "Apple iPhone 14 ((PRODUCT)RED, 128 GB) Currently unavailable Add to Compare Apple iPhone 14 ((PRODUCT)RED, 128 GB) 4.6 3,17,437 Ratings & 11,773 Reviews • 128 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 12MP + 12MP | 12MP Front Camera • A15 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹54,999 Upto ₹39,640 Off on Exchange Bank Offer" [ref=e731] [cursor=pointer]:
+        - /url: /apple-iphone-14-product-red-128-gb/p/itm1f78a4e1a1d76?pid=MOBGHWFHFBJVSW22&lid=LSTMOBGHWFHFBJVSW22H8TJ3V&marketplace=FLIPKART&q=iPhone+14&store=tyy%2F4io&srno=s_1_7&otracker=search&otracker1=search&fm=Search&iid=88a07bc7-781b-4cc1-abc1-67451979e273.MOBGHWFHFBJVSW22.SEARCH&ppt=sp&ppn=sp&ssid=6vqp1z3f740000001759305328513&qH=d36118758fc7c034
+        - generic [ref=e732] [cursor=pointer]:
+          - generic [ref=e733] [cursor=pointer]:
+            - img "Apple iPhone 14 ((PRODUCT)RED, 128 GB)" [ref=e736] [cursor=pointer]
+            - generic:
+              - generic: Currently unavailable
+          - generic [ref=e743] [cursor=pointer]: Add to Compare
+          - img [ref=e746] [cursor=pointer]
+        - generic [ref=e748] [cursor=pointer]:
+          - generic [ref=e749] [cursor=pointer]:
+            - generic [ref=e750] [cursor=pointer]: Apple iPhone 14 ((PRODUCT)RED, 128 GB)
+            - generic [ref=e751] [cursor=pointer]:
+              - generic [ref=e753] [cursor=pointer]:
+                - text: "4.6"
+                - img [ref=e754] [cursor=pointer]
+              - generic [ref=e756] [cursor=pointer]:
+                - generic [ref=e757] [cursor=pointer]: 3,17,437 Ratings
+                - generic [ref=e758] [cursor=pointer]: "&"
+                - generic [ref=e759] [cursor=pointer]: 11,773 Reviews
+            - list [ref=e761] [cursor=pointer]:
+              - listitem [ref=e762] [cursor=pointer]: • 128 GB ROM
+              - listitem [ref=e763] [cursor=pointer]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+              - listitem [ref=e764] [cursor=pointer]: • 12MP + 12MP | 12MP Front Camera
+              - listitem [ref=e765] [cursor=pointer]: • A15 Bionic Chip, 6 Core Processor Processor
+              - listitem [ref=e766] [cursor=pointer]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+          - generic [ref=e767] [cursor=pointer]:
+            - generic [ref=e770] [cursor=pointer]: ₹54,999
+            - img [ref=e772] [cursor=pointer]
+            - generic [ref=e774] [cursor=pointer]:
+              - generic [ref=e775] [cursor=pointer]: Upto
+              - generic [ref=e776] [cursor=pointer]: ₹39,640
+              - generic [ref=e777] [cursor=pointer]: Off on Exchange
+            - generic [ref=e780] [cursor=pointer]: Bank Offer
+      - link "Apple iPhone 14 ((PRODUCT)RED, 256 GB) Currently unavailable Add to Compare Apple iPhone 14 ((PRODUCT)RED, 256 GB) 4.6 3,17,437 Ratings & 11,773 Reviews • 256 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 12MP + 12MP | 12MP Front Camera • A15 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹64,999 Upto ₹43,840 Off on Exchange Bank Offer" [ref=e785] [cursor=pointer]:
+        - /url: /apple-iphone-14-product-red-256-gb/p/itmc370e3b74a893?pid=MOBGHWFHVPXVSKNJ&lid=LSTMOBGHWFHVPXVSKNJN7AM82&marketplace=FLIPKART&q=iPhone+14&store=tyy%2F4io&srno=s_1_8&otracker=search&otracker1=search&fm=Search&iid=88a07bc7-781b-4cc1-abc1-67451979e273.MOBGHWFHVPXVSKNJ.SEARCH&ppt=sp&ppn=sp&ssid=6vqp1z3f740000001759305328513&qH=d36118758fc7c034
+        - generic [ref=e786] [cursor=pointer]:
+          - generic [ref=e787] [cursor=pointer]:
+            - img "Apple iPhone 14 ((PRODUCT)RED, 256 GB)" [ref=e790] [cursor=pointer]
+            - generic:
+              - generic: Currently unavailable
+          - generic [ref=e797] [cursor=pointer]: Add to Compare
+          - img [ref=e800] [cursor=pointer]
+        - generic [ref=e802] [cursor=pointer]:
+          - generic [ref=e803] [cursor=pointer]:
+            - generic [ref=e804] [cursor=pointer]: Apple iPhone 14 ((PRODUCT)RED, 256 GB)
+            - generic [ref=e805] [cursor=pointer]:
+              - generic [ref=e807] [cursor=pointer]:
+                - text: "4.6"
+                - img [ref=e808] [cursor=pointer]
+              - generic [ref=e810] [cursor=pointer]:
+                - generic [ref=e811] [cursor=pointer]: 3,17,437 Ratings
+                - generic [ref=e812] [cursor=pointer]: "&"
+                - generic [ref=e813] [cursor=pointer]: 11,773 Reviews
+            - list [ref=e815] [cursor=pointer]:
+              - listitem [ref=e816] [cursor=pointer]: • 256 GB ROM
+              - listitem [ref=e817] [cursor=pointer]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+              - listitem [ref=e818] [cursor=pointer]: • 12MP + 12MP | 12MP Front Camera
+              - listitem [ref=e819] [cursor=pointer]: • A15 Bionic Chip, 6 Core Processor Processor
+              - listitem [ref=e820] [cursor=pointer]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+          - generic [ref=e821] [cursor=pointer]:
+            - generic [ref=e824] [cursor=pointer]: ₹64,999
+            - img [ref=e826] [cursor=pointer]
+            - generic [ref=e828] [cursor=pointer]:
+              - generic [ref=e829] [cursor=pointer]: Upto
+              - generic [ref=e830] [cursor=pointer]: ₹43,840
+              - generic [ref=e831] [cursor=pointer]: Off on Exchange
+            - generic [ref=e834] [cursor=pointer]: Bank Offer
+      - link "Apple iPhone 14 (Purple, 512 GB) Currently unavailable Add to Compare Apple iPhone 14 (Purple, 512 GB) 4.6 3,17,437 Ratings & 11,773 Reviews • 512 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 12MP + 12MP | 12MP Front Camera • A15 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹89,900 Upto ₹43,840 Off on Exchange Bank Offer" [ref=e839] [cursor=pointer]:
+        - /url: /apple-iphone-14-purple-512-gb/p/itm97a1b385891d0?pid=MOBGHWFHG9HQHTU7&lid=LSTMOBGHWFHG9HQHTU7OVRY05&marketplace=FLIPKART&q=iPhone+14&store=tyy%2F4io&srno=s_1_9&otracker=search&otracker1=search&fm=Search&iid=88a07bc7-781b-4cc1-abc1-67451979e273.MOBGHWFHG9HQHTU7.SEARCH&ppt=sp&ppn=sp&ssid=6vqp1z3f740000001759305328513&qH=d36118758fc7c034
+        - generic [ref=e840] [cursor=pointer]:
+          - generic [ref=e841] [cursor=pointer]:
+            - img "Apple iPhone 14 (Purple, 512 GB)" [ref=e844] [cursor=pointer]
+            - generic:
+              - generic: Currently unavailable
+          - generic [ref=e851] [cursor=pointer]: Add to Compare
+          - img [ref=e854] [cursor=pointer]
+        - generic [ref=e856] [cursor=pointer]:
+          - generic [ref=e857] [cursor=pointer]:
+            - generic [ref=e858] [cursor=pointer]: Apple iPhone 14 (Purple, 512 GB)
+            - generic [ref=e859] [cursor=pointer]:
+              - generic [ref=e861] [cursor=pointer]:
+                - text: "4.6"
+                - img [ref=e862] [cursor=pointer]
+              - generic [ref=e864] [cursor=pointer]:
+                - generic [ref=e865] [cursor=pointer]: 3,17,437 Ratings
+                - generic [ref=e866] [cursor=pointer]: "&"
+                - generic [ref=e867] [cursor=pointer]: 11,773 Reviews
+            - list [ref=e869] [cursor=pointer]:
+              - listitem [ref=e870] [cursor=pointer]: • 512 GB ROM
+              - listitem [ref=e871] [cursor=pointer]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+              - listitem [ref=e872] [cursor=pointer]: • 12MP + 12MP | 12MP Front Camera
+              - listitem [ref=e873] [cursor=pointer]: • A15 Bionic Chip, 6 Core Processor Processor
+              - listitem [ref=e874] [cursor=pointer]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+          - generic [ref=e875] [cursor=pointer]:
+            - generic [ref=e878] [cursor=pointer]: ₹89,900
+            - img [ref=e880] [cursor=pointer]
+            - generic [ref=e882] [cursor=pointer]:
+              - generic [ref=e883] [cursor=pointer]: Upto
+              - generic [ref=e884] [cursor=pointer]: ₹43,840
+              - generic [ref=e885] [cursor=pointer]: Off on Exchange
+            - generic [ref=e888] [cursor=pointer]: Bank Offer
+      - link "Apple iPhone 14 (Starlight, 512 GB) Currently unavailable Add to Compare Apple iPhone 14 (Starlight, 512 GB) 4.6 3,17,437 Ratings & 11,773 Reviews • 512 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 12MP + 12MP | 12MP Front Camera • A15 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹89,900 Upto ₹43,840 Off on Exchange Bank Offer" [ref=e893] [cursor=pointer]:
+        - /url: /apple-iphone-14-starlight-512-gb/p/itm84f832806211e?pid=MOBGHWFHPUUFJJCA&lid=LSTMOBGHWFHPUUFJJCAZ2XHDI&marketplace=FLIPKART&q=iPhone+14&store=tyy%2F4io&srno=s_1_10&otracker=search&otracker1=search&fm=Search&iid=88a07bc7-781b-4cc1-abc1-67451979e273.MOBGHWFHPUUFJJCA.SEARCH&ppt=sp&ppn=sp&ssid=6vqp1z3f740000001759305328513&qH=d36118758fc7c034
+        - generic [ref=e894] [cursor=pointer]:
+          - generic [ref=e895] [cursor=pointer]:
+            - img "Apple iPhone 14 (Starlight, 512 GB)" [ref=e898] [cursor=pointer]
+            - generic:
+              - generic: Currently unavailable
+          - generic [ref=e905] [cursor=pointer]: Add to Compare
+          - img [ref=e908] [cursor=pointer]
+        - generic [ref=e910] [cursor=pointer]:
+          - generic [ref=e911] [cursor=pointer]:
+            - generic [ref=e912] [cursor=pointer]: Apple iPhone 14 (Starlight, 512 GB)
+            - generic [ref=e913] [cursor=pointer]:
+              - generic [ref=e915] [cursor=pointer]:
+                - text: "4.6"
+                - img [ref=e916] [cursor=pointer]
+              - generic [ref=e918] [cursor=pointer]:
+                - generic [ref=e919] [cursor=pointer]: 3,17,437 Ratings
+                - generic [ref=e920] [cursor=pointer]: "&"
+                - generic [ref=e921] [cursor=pointer]: 11,773 Reviews
+            - list [ref=e923] [cursor=pointer]:
+              - listitem [ref=e924] [cursor=pointer]: • 512 GB ROM
+              - listitem [ref=e925] [cursor=pointer]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+              - listitem [ref=e926] [cursor=pointer]: • 12MP + 12MP | 12MP Front Camera
+              - listitem [ref=e927] [cursor=pointer]: • A15 Bionic Chip, 6 Core Processor Processor
+              - listitem [ref=e928] [cursor=pointer]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+          - generic [ref=e929] [cursor=pointer]:
+            - generic [ref=e932] [cursor=pointer]: ₹89,900
+            - img [ref=e934] [cursor=pointer]
+            - generic [ref=e936] [cursor=pointer]:
+              - generic [ref=e937] [cursor=pointer]: Upto
+              - generic [ref=e938] [cursor=pointer]: ₹43,840
+              - generic [ref=e939] [cursor=pointer]: Off on Exchange
+            - generic [ref=e942] [cursor=pointer]: Bank Offer
+      - link "Apple iPhone 14 (Purple, 256 GB) Currently unavailable Add to Compare Apple iPhone 14 (Purple, 256 GB) 4.6 3,17,437 Ratings & 11,773 Reviews • 256 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 12MP + 12MP | 12MP Front Camera • A15 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹64,999 Upto ₹43,840 Off on Exchange Bank Offer" [ref=e947] [cursor=pointer]:
+        - /url: /apple-iphone-14-purple-256-gb/p/itmb2bf402090fae?pid=MOBGHWFHQHE7ZPSB&lid=LSTMOBGHWFHQHE7ZPSBYPXODK&marketplace=FLIPKART&q=iPhone+14&store=tyy%2F4io&srno=s_1_11&otracker=search&otracker1=search&fm=Search&iid=88a07bc7-781b-4cc1-abc1-67451979e273.MOBGHWFHQHE7ZPSB.SEARCH&ppt=sp&ppn=sp&ssid=6vqp1z3f740000001759305328513&qH=d36118758fc7c034
+        - generic [ref=e948] [cursor=pointer]:
+          - generic [ref=e949] [cursor=pointer]:
+            - img "Apple iPhone 14 (Purple, 256 GB)" [ref=e952] [cursor=pointer]
+            - generic:
+              - generic: Currently unavailable
+          - generic [ref=e959] [cursor=pointer]: Add to Compare
+          - img [ref=e962] [cursor=pointer]
+        - generic [ref=e964] [cursor=pointer]:
+          - generic [ref=e965] [cursor=pointer]:
+            - generic [ref=e966] [cursor=pointer]: Apple iPhone 14 (Purple, 256 GB)
+            - generic [ref=e967] [cursor=pointer]:
+              - generic [ref=e969] [cursor=pointer]:
+                - text: "4.6"
+                - img [ref=e970] [cursor=pointer]
+              - generic [ref=e972] [cursor=pointer]:
+                - generic [ref=e973] [cursor=pointer]: 3,17,437 Ratings
+                - generic [ref=e974] [cursor=pointer]: "&"
+                - generic [ref=e975] [cursor=pointer]: 11,773 Reviews
+            - list [ref=e977] [cursor=pointer]:
+              - listitem [ref=e978] [cursor=pointer]: • 256 GB ROM
+              - listitem [ref=e979] [cursor=pointer]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+              - listitem [ref=e980] [cursor=pointer]: • 12MP + 12MP | 12MP Front Camera
+              - listitem [ref=e981] [cursor=pointer]: • A15 Bionic Chip, 6 Core Processor Processor
+              - listitem [ref=e982] [cursor=pointer]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+          - generic [ref=e983] [cursor=pointer]:
+            - generic [ref=e986] [cursor=pointer]: ₹64,999
+            - img [ref=e988] [cursor=pointer]
+            - generic [ref=e990] [cursor=pointer]:
+              - generic [ref=e991] [cursor=pointer]: Upto
+              - generic [ref=e992] [cursor=pointer]: ₹43,840
+              - generic [ref=e993] [cursor=pointer]: Off on Exchange
+            - generic [ref=e996] [cursor=pointer]: Bank Offer
+      - link "Apple iPhone 14 (Blue, 512 GB) Currently unavailable Add to Compare Apple iPhone 14 (Blue, 512 GB) 4.6 3,17,437 Ratings & 11,773 Reviews • 512 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 12MP + 12MP | 12MP Front Camera • A15 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹89,900 Upto ₹43,840 Off on Exchange Bank Offer" [ref=e1001] [cursor=pointer]:
+        - /url: /apple-iphone-14-blue-512-gb/p/itm6f59f7f999d00?pid=MOBGHWFHYRWUSHCF&lid=LSTMOBGHWFHYRWUSHCFXIUNTH&marketplace=FLIPKART&q=iPhone+14&store=tyy%2F4io&srno=s_1_12&otracker=search&otracker1=search&fm=Search&iid=88a07bc7-781b-4cc1-abc1-67451979e273.MOBGHWFHYRWUSHCF.SEARCH&ppt=sp&ppn=sp&ssid=6vqp1z3f740000001759305328513&qH=d36118758fc7c034
+        - generic [ref=e1002] [cursor=pointer]:
+          - generic [ref=e1003] [cursor=pointer]:
+            - img "Apple iPhone 14 (Blue, 512 GB)" [ref=e1006] [cursor=pointer]
+            - generic:
+              - generic: Currently unavailable
+          - generic [ref=e1013] [cursor=pointer]: Add to Compare
+          - img [ref=e1016] [cursor=pointer]
+        - generic [ref=e1018] [cursor=pointer]:
+          - generic [ref=e1019] [cursor=pointer]:
+            - generic [ref=e1020] [cursor=pointer]: Apple iPhone 14 (Blue, 512 GB)
+            - generic [ref=e1021] [cursor=pointer]:
+              - generic [ref=e1023] [cursor=pointer]:
+                - text: "4.6"
+                - img [ref=e1024] [cursor=pointer]
+              - generic [ref=e1026] [cursor=pointer]:
+                - generic [ref=e1027] [cursor=pointer]: 3,17,437 Ratings
+                - generic [ref=e1028] [cursor=pointer]: "&"
+                - generic [ref=e1029] [cursor=pointer]: 11,773 Reviews
+            - list [ref=e1031] [cursor=pointer]:
+              - listitem [ref=e1032] [cursor=pointer]: • 512 GB ROM
+              - listitem [ref=e1033] [cursor=pointer]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+              - listitem [ref=e1034] [cursor=pointer]: • 12MP + 12MP | 12MP Front Camera
+              - listitem [ref=e1035] [cursor=pointer]: • A15 Bionic Chip, 6 Core Processor Processor
+              - listitem [ref=e1036] [cursor=pointer]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+          - generic [ref=e1037] [cursor=pointer]:
+            - generic [ref=e1040] [cursor=pointer]: ₹89,900
+            - img [ref=e1042] [cursor=pointer]
+            - generic [ref=e1044] [cursor=pointer]:
+              - generic [ref=e1045] [cursor=pointer]: Upto
+              - generic [ref=e1046] [cursor=pointer]: ₹43,840
+              - generic [ref=e1047] [cursor=pointer]: Off on Exchange
+            - generic [ref=e1050] [cursor=pointer]: Bank Offer
+      - link "Apple iPhone 14 (Yellow, 256 GB) Currently unavailable Add to Compare Apple iPhone 14 (Yellow, 256 GB) 4.6 3,17,437 Ratings & 11,773 Reviews • 256 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 12MP + 12MP | 12MP Front Camera • A15 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹64,999 Upto ₹43,840 Off on Exchange Bank Offer" [ref=e1055] [cursor=pointer]:
+        - /url: /apple-iphone-14-yellow-256-gb/p/itm045fb5b09118e?pid=MOBGNHT7J3HGB2CZ&lid=LSTMOBGNHT7J3HGB2CZNSXRL1&marketplace=FLIPKART&q=iPhone+14&store=tyy%2F4io&srno=s_1_13&otracker=search&otracker1=search&fm=Search&iid=88a07bc7-781b-4cc1-abc1-67451979e273.MOBGNHT7J3HGB2CZ.SEARCH&ppt=sp&ppn=sp&ssid=6vqp1z3f740000001759305328513&qH=d36118758fc7c034
+        - generic [ref=e1056] [cursor=pointer]:
+          - generic [ref=e1057] [cursor=pointer]:
+            - img "Apple iPhone 14 (Yellow, 256 GB)" [ref=e1060] [cursor=pointer]
+            - generic:
+              - generic: Currently unavailable
+          - generic [ref=e1067] [cursor=pointer]: Add to Compare
+          - img [ref=e1070] [cursor=pointer]
+        - generic [ref=e1072] [cursor=pointer]:
+          - generic [ref=e1073] [cursor=pointer]:
+            - generic [ref=e1074] [cursor=pointer]: Apple iPhone 14 (Yellow, 256 GB)
+            - generic [ref=e1075] [cursor=pointer]:
+              - generic [ref=e1077] [cursor=pointer]:
+                - text: "4.6"
+                - img [ref=e1078] [cursor=pointer]
+              - generic [ref=e1080] [cursor=pointer]:
+                - generic [ref=e1081] [cursor=pointer]: 3,17,437 Ratings
+                - generic [ref=e1082] [cursor=pointer]: "&"
+                - generic [ref=e1083] [cursor=pointer]: 11,773 Reviews
+            - list [ref=e1085] [cursor=pointer]:
+              - listitem [ref=e1086] [cursor=pointer]: • 256 GB ROM
+              - listitem [ref=e1087] [cursor=pointer]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+              - listitem [ref=e1088] [cursor=pointer]: • 12MP + 12MP | 12MP Front Camera
+              - listitem [ref=e1089] [cursor=pointer]: • A15 Bionic Chip, 6 Core Processor Processor
+              - listitem [ref=e1090] [cursor=pointer]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+          - generic [ref=e1091] [cursor=pointer]:
+            - generic [ref=e1094] [cursor=pointer]: ₹64,999
+            - img [ref=e1096] [cursor=pointer]
+            - generic [ref=e1098] [cursor=pointer]:
+              - generic [ref=e1099] [cursor=pointer]: Upto
+              - generic [ref=e1100] [cursor=pointer]: ₹43,840
+              - generic [ref=e1101] [cursor=pointer]: Off on Exchange
+            - generic [ref=e1104] [cursor=pointer]: Bank Offer
+      - link "Apple iPhone 14 (Red, 512 GB) Currently unavailable Add to Compare Apple iPhone 14 (Red, 512 GB) 4.6 3,17,437 Ratings & 11,773 Reviews • 512 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 12MP + 12MP | 12MP Front Camera • A15 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹89,900 Upto ₹43,840 Off on Exchange Bank Offer" [ref=e1109] [cursor=pointer]:
+        - /url: /apple-iphone-14-red-512-gb/p/itm9b970895ea4d5?pid=MOBGHWFHS87QNJ32&lid=LSTMOBGHWFHS87QNJ32W9IACJ&marketplace=FLIPKART&q=iPhone+14&store=tyy%2F4io&srno=s_1_14&otracker=search&otracker1=search&fm=Search&iid=88a07bc7-781b-4cc1-abc1-67451979e273.MOBGHWFHS87QNJ32.SEARCH&ppt=sp&ppn=sp&ssid=6vqp1z3f740000001759305328513&qH=d36118758fc7c034
+        - generic [ref=e1110] [cursor=pointer]:
+          - generic [ref=e1111] [cursor=pointer]:
+            - img "Apple iPhone 14 (Red, 512 GB)" [ref=e1114] [cursor=pointer]
+            - generic:
+              - generic: Currently unavailable
+          - generic [ref=e1121] [cursor=pointer]: Add to Compare
+          - img [ref=e1124] [cursor=pointer]
+        - generic [ref=e1126] [cursor=pointer]:
+          - generic [ref=e1127] [cursor=pointer]:
+            - generic [ref=e1128] [cursor=pointer]: Apple iPhone 14 (Red, 512 GB)
+            - generic [ref=e1129] [cursor=pointer]:
+              - generic [ref=e1131] [cursor=pointer]:
+                - text: "4.6"
+                - img [ref=e1132] [cursor=pointer]
+              - generic [ref=e1134] [cursor=pointer]:
+                - generic [ref=e1135] [cursor=pointer]: 3,17,437 Ratings
+                - generic [ref=e1136] [cursor=pointer]: "&"
+                - generic [ref=e1137] [cursor=pointer]: 11,773 Reviews
+            - list [ref=e1139] [cursor=pointer]:
+              - listitem [ref=e1140] [cursor=pointer]: • 512 GB ROM
+              - listitem [ref=e1141] [cursor=pointer]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+              - listitem [ref=e1142] [cursor=pointer]: • 12MP + 12MP | 12MP Front Camera
+              - listitem [ref=e1143] [cursor=pointer]: • A15 Bionic Chip, 6 Core Processor Processor
+              - listitem [ref=e1144] [cursor=pointer]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+          - generic [ref=e1145] [cursor=pointer]:
+            - generic [ref=e1148] [cursor=pointer]: ₹89,900
+            - img [ref=e1150] [cursor=pointer]
+            - generic [ref=e1152] [cursor=pointer]:
+              - generic [ref=e1153] [cursor=pointer]: Upto
+              - generic [ref=e1154] [cursor=pointer]: ₹43,840
+              - generic [ref=e1155] [cursor=pointer]: Off on Exchange
+            - generic [ref=e1158] [cursor=pointer]: Bank Offer
+      - link "Apple iPhone 14 (Midnight, 512 GB) Currently unavailable Add to Compare Apple iPhone 14 (Midnight, 512 GB) 4.6 3,17,437 Ratings & 11,773 Reviews • 512 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 12MP + 12MP | 12MP Front Camera • A15 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹89,900 Upto ₹43,840 Off on Exchange Bank Offer" [ref=e1163] [cursor=pointer]:
+        - /url: /apple-iphone-14-midnight-512-gb/p/itm01540a8ff03de?pid=MOBGHWFHBEMUZSBY&lid=LSTMOBGHWFHBEMUZSBYWJC9VQ&marketplace=FLIPKART&q=iPhone+14&store=tyy%2F4io&srno=s_1_15&otracker=search&otracker1=search&fm=Search&iid=88a07bc7-781b-4cc1-abc1-67451979e273.MOBGHWFHBEMUZSBY.SEARCH&ppt=sp&ppn=sp&ssid=6vqp1z3f740000001759305328513&qH=d36118758fc7c034
+        - generic [ref=e1164] [cursor=pointer]:
+          - generic [ref=e1165] [cursor=pointer]:
+            - img "Apple iPhone 14 (Midnight, 512 GB)" [ref=e1168] [cursor=pointer]
+            - generic:
+              - generic: Currently unavailable
+          - generic [ref=e1175] [cursor=pointer]: Add to Compare
+          - img [ref=e1178] [cursor=pointer]
+        - generic [ref=e1180] [cursor=pointer]:
+          - generic [ref=e1181] [cursor=pointer]:
+            - generic [ref=e1182] [cursor=pointer]: Apple iPhone 14 (Midnight, 512 GB)
+            - generic [ref=e1183] [cursor=pointer]:
+              - generic [ref=e1185] [cursor=pointer]:
+                - text: "4.6"
+                - img [ref=e1186] [cursor=pointer]
+              - generic [ref=e1188] [cursor=pointer]:
+                - generic [ref=e1189] [cursor=pointer]: 3,17,437 Ratings
+                - generic [ref=e1190] [cursor=pointer]: "&"
+                - generic [ref=e1191] [cursor=pointer]: 11,773 Reviews
+            - list [ref=e1193] [cursor=pointer]:
+              - listitem [ref=e1194] [cursor=pointer]: • 512 GB ROM
+              - listitem [ref=e1195] [cursor=pointer]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+              - listitem [ref=e1196] [cursor=pointer]: • 12MP + 12MP | 12MP Front Camera
+              - listitem [ref=e1197] [cursor=pointer]: • A15 Bionic Chip, 6 Core Processor Processor
+              - listitem [ref=e1198] [cursor=pointer]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+          - generic [ref=e1199] [cursor=pointer]:
+            - generic [ref=e1202] [cursor=pointer]: ₹89,900
+            - img [ref=e1204] [cursor=pointer]
+            - generic [ref=e1206] [cursor=pointer]:
+              - generic [ref=e1207] [cursor=pointer]: Upto
+              - generic [ref=e1208] [cursor=pointer]: ₹43,840
+              - generic [ref=e1209] [cursor=pointer]: Off on Exchange
+            - generic [ref=e1212] [cursor=pointer]: Bank Offer
+      - link "Apple iPhone 14 (Yellow, 128 GB) Currently unavailable Add to Compare Apple iPhone 14 (Yellow, 128 GB) 4.6 3,17,437 Ratings & 11,773 Reviews • 128 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 12MP + 12MP | 12MP Front Camera • A15 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹54,999 Upto ₹39,640 Off on Exchange Bank Offer" [ref=e1217] [cursor=pointer]:
+        - /url: /apple-iphone-14-yellow-128-gb/p/itmaa0785520dd68?pid=MOBGNHT7HJFDHHAC&lid=LSTMOBGNHT7HJFDHHACULC6HX&marketplace=FLIPKART&q=iPhone+14&store=tyy%2F4io&srno=s_1_16&otracker=search&otracker1=search&fm=Search&iid=88a07bc7-781b-4cc1-abc1-67451979e273.MOBGNHT7HJFDHHAC.SEARCH&ppt=sp&ppn=sp&ssid=6vqp1z3f740000001759305328513&qH=d36118758fc7c034
+        - generic [ref=e1218] [cursor=pointer]:
+          - generic [ref=e1219] [cursor=pointer]:
+            - img "Apple iPhone 14 (Yellow, 128 GB)" [ref=e1222] [cursor=pointer]
+            - generic:
+              - generic: Currently unavailable
+          - generic [ref=e1229] [cursor=pointer]: Add to Compare
+          - img [ref=e1232] [cursor=pointer]
+        - generic [ref=e1234] [cursor=pointer]:
+          - generic [ref=e1235] [cursor=pointer]:
+            - generic [ref=e1236] [cursor=pointer]: Apple iPhone 14 (Yellow, 128 GB)
+            - generic [ref=e1237] [cursor=pointer]:
+              - generic [ref=e1239] [cursor=pointer]:
+                - text: "4.6"
+                - img [ref=e1240] [cursor=pointer]
+              - generic [ref=e1242] [cursor=pointer]:
+                - generic [ref=e1243] [cursor=pointer]: 3,17,437 Ratings
+                - generic [ref=e1244] [cursor=pointer]: "&"
+                - generic [ref=e1245] [cursor=pointer]: 11,773 Reviews
+            - list [ref=e1247] [cursor=pointer]:
+              - listitem [ref=e1248] [cursor=pointer]: • 128 GB ROM
+              - listitem [ref=e1249] [cursor=pointer]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+              - listitem [ref=e1250] [cursor=pointer]: • 12MP + 12MP | 12MP Front Camera
+              - listitem [ref=e1251] [cursor=pointer]: • A15 Bionic Chip, 6 Core Processor Processor
+              - listitem [ref=e1252] [cursor=pointer]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+          - generic [ref=e1253] [cursor=pointer]:
+            - generic [ref=e1256] [cursor=pointer]: ₹54,999
+            - img [ref=e1258] [cursor=pointer]
+            - generic [ref=e1260] [cursor=pointer]:
+              - generic [ref=e1261] [cursor=pointer]: Upto
+              - generic [ref=e1262] [cursor=pointer]: ₹39,640
+              - generic [ref=e1263] [cursor=pointer]: Off on Exchange
+            - generic [ref=e1266] [cursor=pointer]: Bank Offer
+      - link "Apple iPhone 14 (Yellow, 512 GB) Currently unavailable Add to Compare Apple iPhone 14 (Yellow, 512 GB) 4.6 3,17,437 Ratings & 11,773 Reviews • 512 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 12MP + 12MP | 12MP Front Camera • A15 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹89,900 Upto ₹43,840 Off on Exchange Bank Offer" [ref=e1271] [cursor=pointer]:
+        - /url: /apple-iphone-14-yellow-512-gb/p/itm228ad5fd691bd?pid=MOBGNHT7UDGMMMBD&lid=LSTMOBGNHT7UDGMMMBDJ8FAZ9&marketplace=FLIPKART&q=iPhone+14&store=tyy%2F4io&srno=s_1_17&otracker=search&otracker1=search&fm=Search&iid=88a07bc7-781b-4cc1-abc1-67451979e273.MOBGNHT7UDGMMMBD.SEARCH&ppt=sp&ppn=sp&ssid=6vqp1z3f740000001759305328513&qH=d36118758fc7c034
+        - generic [ref=e1272] [cursor=pointer]:
+          - generic [ref=e1273] [cursor=pointer]:
+            - img "Apple iPhone 14 (Yellow, 512 GB)" [ref=e1276] [cursor=pointer]
+            - generic:
+              - generic: Currently unavailable
+          - generic [ref=e1283] [cursor=pointer]: Add to Compare
+          - img [ref=e1286] [cursor=pointer]
+        - generic [ref=e1288] [cursor=pointer]:
+          - generic [ref=e1289] [cursor=pointer]:
+            - generic [ref=e1290] [cursor=pointer]: Apple iPhone 14 (Yellow, 512 GB)
+            - generic [ref=e1291] [cursor=pointer]:
+              - generic [ref=e1293] [cursor=pointer]:
+                - text: "4.6"
+                - img [ref=e1294] [cursor=pointer]
+              - generic [ref=e1296] [cursor=pointer]:
+                - generic [ref=e1297] [cursor=pointer]: 3,17,437 Ratings
+                - generic [ref=e1298] [cursor=pointer]: "&"
+                - generic [ref=e1299] [cursor=pointer]: 11,773 Reviews
+            - list [ref=e1301] [cursor=pointer]:
+              - listitem [ref=e1302] [cursor=pointer]: • 512 GB ROM
+              - listitem [ref=e1303] [cursor=pointer]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+              - listitem [ref=e1304] [cursor=pointer]: • 12MP + 12MP | 12MP Front Camera
+              - listitem [ref=e1305] [cursor=pointer]: • A15 Bionic Chip, 6 Core Processor Processor
+              - listitem [ref=e1306] [cursor=pointer]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+          - generic [ref=e1307] [cursor=pointer]:
+            - generic [ref=e1310] [cursor=pointer]: ₹89,900
+            - img [ref=e1312] [cursor=pointer]
+            - generic [ref=e1314] [cursor=pointer]:
+              - generic [ref=e1315] [cursor=pointer]: Upto
+              - generic [ref=e1316] [cursor=pointer]: ₹43,840
+              - generic [ref=e1317] [cursor=pointer]: Off on Exchange
+            - generic [ref=e1320] [cursor=pointer]: Bank Offer
+      - link "Apple iPhone 14 (Purple, 128 GB) Currently unavailable Add to Compare Apple iPhone 14 (Purple, 128 GB) 4.6 3,17,437 Ratings & 11,773 Reviews • 128 GB ROM • 15.49 cm (6.1 inch) Super Retina XDR Display • 12MP + 12MP | 12MP Front Camera • A15 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹54,999 Upto ₹39,640 Off on Exchange Bank Offer" [ref=e1325] [cursor=pointer]:
+        - /url: /apple-iphone-14-purple-128-gb/p/itm0b581eba85e08?pid=MOBGHWFHQFSQYBFU&lid=LSTMOBGHWFHQFSQYBFUUF0OWI&marketplace=FLIPKART&q=iPhone+14&store=tyy%2F4io&srno=s_1_18&otracker=search&otracker1=search&fm=Search&iid=88a07bc7-781b-4cc1-abc1-67451979e273.MOBGHWFHQFSQYBFU.SEARCH&ppt=sp&ppn=sp&ssid=6vqp1z3f740000001759305328513&qH=d36118758fc7c034
+        - generic [ref=e1326] [cursor=pointer]:
+          - generic [ref=e1327] [cursor=pointer]:
+            - img "Apple iPhone 14 (Purple, 128 GB)" [ref=e1330] [cursor=pointer]
+            - generic:
+              - generic: Currently unavailable
+          - generic [ref=e1337] [cursor=pointer]: Add to Compare
+          - img [ref=e1340] [cursor=pointer]
+        - generic [ref=e1342] [cursor=pointer]:
+          - generic [ref=e1343] [cursor=pointer]:
+            - generic [ref=e1344] [cursor=pointer]: Apple iPhone 14 (Purple, 128 GB)
+            - generic [ref=e1345] [cursor=pointer]:
+              - generic [ref=e1347] [cursor=pointer]:
+                - text: "4.6"
+                - img [ref=e1348] [cursor=pointer]
+              - generic [ref=e1350] [cursor=pointer]:
+                - generic [ref=e1351] [cursor=pointer]: 3,17,437 Ratings
+                - generic [ref=e1352] [cursor=pointer]: "&"
+                - generic [ref=e1353] [cursor=pointer]: 11,773 Reviews
+            - list [ref=e1355] [cursor=pointer]:
+              - listitem [ref=e1356] [cursor=pointer]: • 128 GB ROM
+              - listitem [ref=e1357] [cursor=pointer]: • 15.49 cm (6.1 inch) Super Retina XDR Display
+              - listitem [ref=e1358] [cursor=pointer]: • 12MP + 12MP | 12MP Front Camera
+              - listitem [ref=e1359] [cursor=pointer]: • A15 Bionic Chip, 6 Core Processor Processor
+              - listitem [ref=e1360] [cursor=pointer]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+          - generic [ref=e1361] [cursor=pointer]:
+            - generic [ref=e1364] [cursor=pointer]: ₹54,999
+            - img [ref=e1366] [cursor=pointer]
+            - generic [ref=e1368] [cursor=pointer]:
+              - generic [ref=e1369] [cursor=pointer]: Upto
+              - generic [ref=e1370] [cursor=pointer]: ₹39,640
+              - generic [ref=e1371] [cursor=pointer]: Off on Exchange
+            - generic [ref=e1374] [cursor=pointer]: Bank Offer
+      - link "Apple iPhone 14 Plus (Starlight, 128 GB) Add to Compare Apple iPhone 14 Plus (Starlight, 128 GB) 4.6 86,524 Ratings & 4,758 Reviews • 128 GB ROM • 17.02 cm (6.7 inch) Super Retina XDR Display • 12MP + 12MP | 12MP Front Camera • A15 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹69,900 Only few left Upto ₹43,840 Off on Exchange" [ref=e1379] [cursor=pointer]:
+        - /url: /apple-iphone-14-plus-starlight-128-gb/p/itmc922ddc8af349?pid=MOBGHWFHVCB2YZYR&lid=LSTMOBGHWFHVCB2YZYRBDOEVN&marketplace=FLIPKART&q=iPhone+14&store=tyy%2F4io&srno=s_1_19&otracker=search&otracker1=search&fm=Search&iid=88a07bc7-781b-4cc1-abc1-67451979e273.MOBGHWFHVCB2YZYR.SEARCH&ppt=sp&ppn=sp&ssid=6vqp1z3f740000001759305328513&qH=d36118758fc7c034
+        - generic [ref=e1380] [cursor=pointer]:
+          - img "Apple iPhone 14 Plus (Starlight, 128 GB)" [ref=e1384] [cursor=pointer]
+          - generic [ref=e1391] [cursor=pointer]: Add to Compare
+          - img [ref=e1394] [cursor=pointer]
+        - generic [ref=e1396] [cursor=pointer]:
+          - generic [ref=e1397] [cursor=pointer]:
+            - generic [ref=e1398] [cursor=pointer]: Apple iPhone 14 Plus (Starlight, 128 GB)
+            - generic [ref=e1399] [cursor=pointer]:
+              - generic [ref=e1401] [cursor=pointer]:
+                - text: "4.6"
+                - img [ref=e1402] [cursor=pointer]
+              - generic [ref=e1404] [cursor=pointer]:
+                - generic [ref=e1405] [cursor=pointer]: 86,524 Ratings
+                - generic [ref=e1406] [cursor=pointer]: "&"
+                - generic [ref=e1407] [cursor=pointer]: 4,758 Reviews
+            - list [ref=e1409] [cursor=pointer]:
+              - listitem [ref=e1410] [cursor=pointer]: • 128 GB ROM
+              - listitem [ref=e1411] [cursor=pointer]: • 17.02 cm (6.7 inch) Super Retina XDR Display
+              - listitem [ref=e1412] [cursor=pointer]: • 12MP + 12MP | 12MP Front Camera
+              - listitem [ref=e1413] [cursor=pointer]: • A15 Bionic Chip, 6 Core Processor Processor
+              - listitem [ref=e1414] [cursor=pointer]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+          - generic [ref=e1415] [cursor=pointer]:
+            - generic [ref=e1418] [cursor=pointer]: ₹69,900
+            - img [ref=e1420] [cursor=pointer]
+            - generic [ref=e1423] [cursor=pointer]: Only few left
+            - generic [ref=e1425] [cursor=pointer]:
+              - generic [ref=e1426] [cursor=pointer]: Upto
+              - generic [ref=e1427] [cursor=pointer]: ₹43,840
+              - generic [ref=e1428] [cursor=pointer]: Off on Exchange
+      - link "Apple iPhone 14 Plus ((PRODUCT)RED, 128 GB) Currently unavailable Add to Compare Apple iPhone 14 Plus ((PRODUCT)RED, 128 GB) 4.6 86,524 Ratings & 4,758 Reviews • 128 GB ROM • 17.02 cm (6.7 inch) Super Retina XDR Display • 12MP + 12MP | 12MP Front Camera • A15 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹69,900 Upto ₹43,840 Off on Exchange Bank Offer" [ref=e1433] [cursor=pointer]:
+        - /url: /apple-iphone-14-plus-product-red-128-gb/p/itm185314a3fac59?pid=MOBGHWFH2KZRNRH5&lid=LSTMOBGHWFH2KZRNRH5NEHUFB&marketplace=FLIPKART&q=iPhone+14&store=tyy%2F4io&srno=s_1_20&otracker=search&otracker1=search&fm=Search&iid=88a07bc7-781b-4cc1-abc1-67451979e273.MOBGHWFH2KZRNRH5.SEARCH&ppt=sp&ppn=sp&ssid=6vqp1z3f740000001759305328513&qH=d36118758fc7c034
+        - generic [ref=e1434] [cursor=pointer]:
+          - generic [ref=e1435] [cursor=pointer]:
+            - img "Apple iPhone 14 Plus ((PRODUCT)RED, 128 GB)" [ref=e1438] [cursor=pointer]
+            - generic:
+              - generic: Currently unavailable
+          - generic [ref=e1445] [cursor=pointer]: Add to Compare
+          - img [ref=e1448] [cursor=pointer]
+        - generic [ref=e1450] [cursor=pointer]:
+          - generic [ref=e1451] [cursor=pointer]:
+            - generic [ref=e1452] [cursor=pointer]: Apple iPhone 14 Plus ((PRODUCT)RED, 128 GB)
+            - generic [ref=e1453] [cursor=pointer]:
+              - generic [ref=e1455] [cursor=pointer]:
+                - text: "4.6"
+                - img [ref=e1456] [cursor=pointer]
+              - generic [ref=e1458] [cursor=pointer]:
+                - generic [ref=e1459] [cursor=pointer]: 86,524 Ratings
+                - generic [ref=e1460] [cursor=pointer]: "&"
+                - generic [ref=e1461] [cursor=pointer]: 4,758 Reviews
+            - list [ref=e1463] [cursor=pointer]:
+              - listitem [ref=e1464] [cursor=pointer]: • 128 GB ROM
+              - listitem [ref=e1465] [cursor=pointer]: • 17.02 cm (6.7 inch) Super Retina XDR Display
+              - listitem [ref=e1466] [cursor=pointer]: • 12MP + 12MP | 12MP Front Camera
+              - listitem [ref=e1467] [cursor=pointer]: • A15 Bionic Chip, 6 Core Processor Processor
+              - listitem [ref=e1468] [cursor=pointer]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+          - generic [ref=e1469] [cursor=pointer]:
+            - generic [ref=e1472] [cursor=pointer]: ₹69,900
+            - img [ref=e1474] [cursor=pointer]
+            - generic [ref=e1476] [cursor=pointer]:
+              - generic [ref=e1477] [cursor=pointer]: Upto
+              - generic [ref=e1478] [cursor=pointer]: ₹43,840
+              - generic [ref=e1479] [cursor=pointer]: Off on Exchange
+            - generic [ref=e1482] [cursor=pointer]: Bank Offer
+      - link "Apple iPhone 14 Plus (Midnight, 512 GB) Currently unavailable Add to Compare Apple iPhone 14 Plus (Midnight, 512 GB) 4.6 86,524 Ratings & 4,758 Reviews • 512 GB ROM • 17.02 cm (6.7 inch) Super Retina XDR Display • 12MP + 12MP | 12MP Front Camera • A15 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹99,900 Upto ₹43,840 Off on Exchange Bank Offer" [ref=e1487] [cursor=pointer]:
+        - /url: /apple-iphone-14-plus-midnight-512-gb/p/itmba1df8d8397fb?pid=MOBGHWFHDH5HTS54&lid=LSTMOBGHWFHDH5HTS54RLBSJP&marketplace=FLIPKART&q=iPhone+14&store=tyy%2F4io&srno=s_1_21&otracker=search&otracker1=search&fm=Search&iid=88a07bc7-781b-4cc1-abc1-67451979e273.MOBGHWFHDH5HTS54.SEARCH&ppt=sp&ppn=sp&ssid=6vqp1z3f740000001759305328513&qH=d36118758fc7c034
+        - generic [ref=e1488] [cursor=pointer]:
+          - generic [ref=e1489] [cursor=pointer]:
+            - img "Apple iPhone 14 Plus (Midnight, 512 GB)" [ref=e1492] [cursor=pointer]
+            - generic:
+              - generic: Currently unavailable
+          - generic [ref=e1499] [cursor=pointer]: Add to Compare
+          - img [ref=e1502] [cursor=pointer]
+        - generic [ref=e1504] [cursor=pointer]:
+          - generic [ref=e1505] [cursor=pointer]:
+            - generic [ref=e1506] [cursor=pointer]: Apple iPhone 14 Plus (Midnight, 512 GB)
+            - generic [ref=e1507] [cursor=pointer]:
+              - generic [ref=e1509] [cursor=pointer]:
+                - text: "4.6"
+                - img [ref=e1510] [cursor=pointer]
+              - generic [ref=e1512] [cursor=pointer]:
+                - generic [ref=e1513] [cursor=pointer]: 86,524 Ratings
+                - generic [ref=e1514] [cursor=pointer]: "&"
+                - generic [ref=e1515] [cursor=pointer]: 4,758 Reviews
+            - list [ref=e1517] [cursor=pointer]:
+              - listitem [ref=e1518] [cursor=pointer]: • 512 GB ROM
+              - listitem [ref=e1519] [cursor=pointer]: • 17.02 cm (6.7 inch) Super Retina XDR Display
+              - listitem [ref=e1520] [cursor=pointer]: • 12MP + 12MP | 12MP Front Camera
+              - listitem [ref=e1521] [cursor=pointer]: • A15 Bionic Chip, 6 Core Processor Processor
+              - listitem [ref=e1522] [cursor=pointer]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+          - generic [ref=e1523] [cursor=pointer]:
+            - generic [ref=e1526] [cursor=pointer]: ₹99,900
+            - img [ref=e1528] [cursor=pointer]
+            - generic [ref=e1530] [cursor=pointer]:
+              - generic [ref=e1531] [cursor=pointer]: Upto
+              - generic [ref=e1532] [cursor=pointer]: ₹43,840
+              - generic [ref=e1533] [cursor=pointer]: Off on Exchange
+            - generic [ref=e1536] [cursor=pointer]: Bank Offer
+      - link "Apple iPhone 14 Plus (Purple, 256 GB) Currently unavailable Add to Compare Apple iPhone 14 Plus (Purple, 256 GB) 4.6 86,524 Ratings & 4,758 Reviews • 256 GB ROM • 17.02 cm (6.7 inch) Super Retina XDR Display • 12MP + 12MP | 12MP Front Camera • A15 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹79,900 Upto ₹43,840 Off on Exchange Bank Offer" [ref=e1541] [cursor=pointer]:
+        - /url: /apple-iphone-14-plus-purple-256-gb/p/itm871debcfe760c?pid=MOBGHWFHNJZZRHEN&lid=LSTMOBGHWFHNJZZRHENYREPF6&marketplace=FLIPKART&q=iPhone+14&store=tyy%2F4io&srno=s_1_22&otracker=search&otracker1=search&fm=Search&iid=88a07bc7-781b-4cc1-abc1-67451979e273.MOBGHWFHNJZZRHEN.SEARCH&ppt=sp&ppn=sp&ssid=6vqp1z3f740000001759305328513&qH=d36118758fc7c034
+        - generic [ref=e1542] [cursor=pointer]:
+          - generic [ref=e1543] [cursor=pointer]:
+            - img "Apple iPhone 14 Plus (Purple, 256 GB)" [ref=e1546] [cursor=pointer]
+            - generic:
+              - generic: Currently unavailable
+          - generic [ref=e1553] [cursor=pointer]: Add to Compare
+          - img [ref=e1556] [cursor=pointer]
+        - generic [ref=e1558] [cursor=pointer]:
+          - generic [ref=e1559] [cursor=pointer]:
+            - generic [ref=e1560] [cursor=pointer]: Apple iPhone 14 Plus (Purple, 256 GB)
+            - generic [ref=e1561] [cursor=pointer]:
+              - generic [ref=e1563] [cursor=pointer]:
+                - text: "4.6"
+                - img [ref=e1564] [cursor=pointer]
+              - generic [ref=e1566] [cursor=pointer]:
+                - generic [ref=e1567] [cursor=pointer]: 86,524 Ratings
+                - generic [ref=e1568] [cursor=pointer]: "&"
+                - generic [ref=e1569] [cursor=pointer]: 4,758 Reviews
+            - list [ref=e1571] [cursor=pointer]:
+              - listitem [ref=e1572] [cursor=pointer]: • 256 GB ROM
+              - listitem [ref=e1573] [cursor=pointer]: • 17.02 cm (6.7 inch) Super Retina XDR Display
+              - listitem [ref=e1574] [cursor=pointer]: • 12MP + 12MP | 12MP Front Camera
+              - listitem [ref=e1575] [cursor=pointer]: • A15 Bionic Chip, 6 Core Processor Processor
+              - listitem [ref=e1576] [cursor=pointer]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+          - generic [ref=e1577] [cursor=pointer]:
+            - generic [ref=e1580] [cursor=pointer]: ₹79,900
+            - img [ref=e1582] [cursor=pointer]
+            - generic [ref=e1584] [cursor=pointer]:
+              - generic [ref=e1585] [cursor=pointer]: Upto
+              - generic [ref=e1586] [cursor=pointer]: ₹43,840
+              - generic [ref=e1587] [cursor=pointer]: Off on Exchange
+            - generic [ref=e1590] [cursor=pointer]: Bank Offer
+      - link "Apple iPhone 14 Plus (Blue, 128 GB) Currently unavailable Add to Compare Apple iPhone 14 Plus (Blue, 128 GB) 4.6 86,524 Ratings & 4,758 Reviews • 128 GB ROM • 17.02 cm (6.7 inch) Super Retina XDR Display • 12MP + 12MP | 12MP Front Camera • A15 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹69,900 Upto ₹43,840 Off on Exchange Bank Offer" [ref=e1595] [cursor=pointer]:
+        - /url: /apple-iphone-14-plus-blue-128-gb/p/itmac8385391b02b?pid=MOBGHWFHUYWGB5F2&lid=LSTMOBGHWFHUYWGB5F2KSUISK&marketplace=FLIPKART&q=iPhone+14&store=tyy%2F4io&srno=s_1_23&otracker=search&otracker1=search&fm=Search&iid=88a07bc7-781b-4cc1-abc1-67451979e273.MOBGHWFHUYWGB5F2.SEARCH&ppt=sp&ppn=sp&ssid=6vqp1z3f740000001759305328513&qH=d36118758fc7c034
+        - generic [ref=e1596] [cursor=pointer]:
+          - generic [ref=e1597] [cursor=pointer]:
+            - img "Apple iPhone 14 Plus (Blue, 128 GB)" [ref=e1600] [cursor=pointer]
+            - generic:
+              - generic: Currently unavailable
+          - generic [ref=e1607] [cursor=pointer]: Add to Compare
+          - img [ref=e1610] [cursor=pointer]
+        - generic [ref=e1612] [cursor=pointer]:
+          - generic [ref=e1613] [cursor=pointer]:
+            - generic [ref=e1614] [cursor=pointer]: Apple iPhone 14 Plus (Blue, 128 GB)
+            - generic [ref=e1615] [cursor=pointer]:
+              - generic [ref=e1617] [cursor=pointer]:
+                - text: "4.6"
+                - img [ref=e1618] [cursor=pointer]
+              - generic [ref=e1620] [cursor=pointer]:
+                - generic [ref=e1621] [cursor=pointer]: 86,524 Ratings
+                - generic [ref=e1622] [cursor=pointer]: "&"
+                - generic [ref=e1623] [cursor=pointer]: 4,758 Reviews
+            - list [ref=e1625] [cursor=pointer]:
+              - listitem [ref=e1626] [cursor=pointer]: • 128 GB ROM
+              - listitem [ref=e1627] [cursor=pointer]: • 17.02 cm (6.7 inch) Super Retina XDR Display
+              - listitem [ref=e1628] [cursor=pointer]: • 12MP + 12MP | 12MP Front Camera
+              - listitem [ref=e1629] [cursor=pointer]: • A15 Bionic Chip, 6 Core Processor Processor
+              - listitem [ref=e1630] [cursor=pointer]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+          - generic [ref=e1631] [cursor=pointer]:
+            - generic [ref=e1634] [cursor=pointer]: ₹69,900
+            - img [ref=e1636] [cursor=pointer]
+            - generic [ref=e1638] [cursor=pointer]:
+              - generic [ref=e1639] [cursor=pointer]: Upto
+              - generic [ref=e1640] [cursor=pointer]: ₹43,840
+              - generic [ref=e1641] [cursor=pointer]: Off on Exchange
+            - generic [ref=e1644] [cursor=pointer]: Bank Offer
+      - link "Apple iPhone 14 Plus (Yellow, 512 GB) Currently unavailable Add to Compare Apple iPhone 14 Plus (Yellow, 512 GB) 4.6 86,524 Ratings & 4,758 Reviews • 512 GB ROM • 17.02 cm (6.7 inch) Super Retina XDR Display • 12MP + 12MP | 12MP Front Camera • A15 Bionic Chip, 6 Core Processor Processor • 1 year warranty for phone and 1 year warranty for in Box Accessories. ₹99,900 Upto ₹43,840 Off on Exchange Bank Offer" [ref=e1649] [cursor=pointer]:
+        - /url: /apple-iphone-14-plus-yellow-512-gb/p/itme8304267a4605?pid=MOBGNHT7J4NZUWZ3&lid=LSTMOBGNHT7J4NZUWZ385LZGM&marketplace=FLIPKART&q=iPhone+14&store=tyy%2F4io&srno=s_1_24&otracker=search&otracker1=search&fm=Search&iid=88a07bc7-781b-4cc1-abc1-67451979e273.MOBGNHT7J4NZUWZ3.SEARCH&ppt=sp&ppn=sp&ssid=6vqp1z3f740000001759305328513&qH=d36118758fc7c034
+        - generic [ref=e1650] [cursor=pointer]:
+          - generic [ref=e1651] [cursor=pointer]:
+            - img "Apple iPhone 14 Plus (Yellow, 512 GB)" [ref=e1654] [cursor=pointer]
+            - generic:
+              - generic: Currently unavailable
+          - generic [ref=e1661] [cursor=pointer]: Add to Compare
+          - img [ref=e1664] [cursor=pointer]
+        - generic [ref=e1666] [cursor=pointer]:
+          - generic [ref=e1667] [cursor=pointer]:
+            - generic [ref=e1668] [cursor=pointer]: Apple iPhone 14 Plus (Yellow, 512 GB)
+            - generic [ref=e1669] [cursor=pointer]:
+              - generic [ref=e1671] [cursor=pointer]:
+                - text: "4.6"
+                - img [ref=e1672] [cursor=pointer]
+              - generic [ref=e1674] [cursor=pointer]:
+                - generic [ref=e1675] [cursor=pointer]: 86,524 Ratings
+                - generic [ref=e1676] [cursor=pointer]: "&"
+                - generic [ref=e1677] [cursor=pointer]: 4,758 Reviews
+            - list [ref=e1679] [cursor=pointer]:
+              - listitem [ref=e1680] [cursor=pointer]: • 512 GB ROM
+              - listitem [ref=e1681] [cursor=pointer]: • 17.02 cm (6.7 inch) Super Retina XDR Display
+              - listitem [ref=e1682] [cursor=pointer]: • 12MP + 12MP | 12MP Front Camera
+              - listitem [ref=e1683] [cursor=pointer]: • A15 Bionic Chip, 6 Core Processor Processor
+              - listitem [ref=e1684] [cursor=pointer]: • 1 year warranty for phone and 1 year warranty for in Box Accessories.
+          - generic [ref=e1685] [cursor=pointer]:
+            - generic [ref=e1688] [cursor=pointer]: ₹99,900
+            - img [ref=e1690] [cursor=pointer]
+            - generic [ref=e1692] [cursor=pointer]:
+              - generic [ref=e1693] [cursor=pointer]: Upto
+              - generic [ref=e1694] [cursor=pointer]: ₹43,840
+              - generic [ref=e1695] [cursor=pointer]: Off on Exchange
+            - generic [ref=e1698] [cursor=pointer]: Bank Offer
+      - generic [ref=e1701]:
+        - generic [ref=e1702]: Page 1 of 7
+        - navigation [ref=e1703]:
+          - link "1" [ref=e1704] [cursor=pointer]:
+            - /url: /search?q=iPhone+14&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&p%5B%5D=facets.brand%255B%255D%3DApple&page=1
+          - link "2" [ref=e1705] [cursor=pointer]:
+            - /url: /search?q=iPhone+14&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&p%5B%5D=facets.brand%255B%255D%3DApple&page=2
+          - link "3" [ref=e1706] [cursor=pointer]:
+            - /url: /search?q=iPhone+14&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&p%5B%5D=facets.brand%255B%255D%3DApple&page=3
+          - link "4" [ref=e1707] [cursor=pointer]:
+            - /url: /search?q=iPhone+14&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&p%5B%5D=facets.brand%255B%255D%3DApple&page=4
+          - link "5" [ref=e1708] [cursor=pointer]:
+            - /url: /search?q=iPhone+14&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&p%5B%5D=facets.brand%255B%255D%3DApple&page=5
+          - link "6" [ref=e1709] [cursor=pointer]:
+            - /url: /search?q=iPhone+14&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&p%5B%5D=facets.brand%255B%255D%3DApple&page=6
+          - link "7" [ref=e1710] [cursor=pointer]:
+            - /url: /search?q=iPhone+14&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&p%5B%5D=facets.brand%255B%255D%3DApple&page=7
+          - link "Next" [ref=e1711] [cursor=pointer]:
+            - /url: /search?q=iPhone+14&otracker=search&otracker1=search&marketplace=FLIPKART&as-show=off&as=off&p%5B%5D=facets.brand%255B%255D%3DApple&page=2
+            - generic [ref=e1712] [cursor=pointer]: Next
+      - generic [ref=e1714]:
+        - generic [ref=e1715]: Did you find what you were looking for?
+        - generic [ref=e1716]:
+          - generic [ref=e1717] [cursor=pointer]: "Yes"
+          - generic [ref=e1718] [cursor=pointer]: "No"
+  - contentinfo [ref=e1719]:
+    - generic [ref=e1721]:
+      - generic [ref=e1722]:
+        - generic [ref=e1723]:
+          - generic [ref=e1724]: ABOUT
+          - link "Contact Us" [ref=e1725] [cursor=pointer]:
+            - /url: /helpcentre?otracker=footer_navlinks
+          - link "About Us" [ref=e1726] [cursor=pointer]:
+            - /url: https://corporate.flipkart.net/corporate-home
+          - link "Careers" [ref=e1727] [cursor=pointer]:
+            - /url: https://www.flipkartcareers.com/?otracker=footer_navlinks
+          - link "Flipkart Stories" [ref=e1728] [cursor=pointer]:
+            - /url: http://stories.flipkart.com/?otracker=footer_navlinks
+          - link "Press" [ref=e1729] [cursor=pointer]:
+            - /url: http://stories.flipkart.com/category/top-stories/news/
+          - link "Corporate Information" [ref=e1730] [cursor=pointer]:
+            - /url: /corporate-information
+        - generic [ref=e1731]:
+          - generic [ref=e1732]: GROUP COMPANIES
+          - link "Myntra" [ref=e1733] [cursor=pointer]:
+            - /url: https://www.myntra.com/
+          - link "Cleartrip" [ref=e1734] [cursor=pointer]:
+            - /url: https://www.cleartrip.com/
+          - link "Shopsy" [ref=e1735] [cursor=pointer]:
+            - /url: https://www.shopsy.in/
+        - generic [ref=e1736]:
+          - generic [ref=e1737]: HELP
+          - link "Payments" [ref=e1738] [cursor=pointer]:
+            - /url: /pages/payments
+          - link "Shipping" [ref=e1739] [cursor=pointer]:
+            - /url: /pages/shipping
+          - link "Cancellation & Returns" [ref=e1740] [cursor=pointer]:
+            - /url: /helpcentre?catalog=55c9c6edb000002e002c1701&view=CATALOG
+          - link "FAQ" [ref=e1741] [cursor=pointer]:
+            - /url: /helpcentre?catalog=55c9c8e2b0000023002c1702&view=CATALOG
+        - generic [ref=e1742]:
+          - generic [ref=e1743]: CONSUMER POLICY
+          - link "Cancellation & Returns" [ref=e1744] [cursor=pointer]:
+            - /url: /pages/returnpolicy?otracker=footer_navlinks
+          - link "Terms Of Use" [ref=e1745] [cursor=pointer]:
+            - /url: /pages/terms?otracker=footer_navlinks
+          - link "Security" [ref=e1746] [cursor=pointer]:
+            - /url: /pages/paymentsecurity?otracker=footer_navlinks
+          - link "Privacy" [ref=e1747] [cursor=pointer]:
+            - /url: /pages/privacypolicy?otracker=footer_navlinks
+          - link "Sitemap" [ref=e1748] [cursor=pointer]:
+            - /url: /sitemap?otracker=footer_navlinks
+          - link "Grievance Redressal" [ref=e1749] [cursor=pointer]:
+            - /url: /pages/grievance-redressal-mechanism?otracker=footer_navlinks
+          - link "EPR Compliance" [ref=e1750] [cursor=pointer]:
+            - /url: /pages/ewaste-compliance-tnc?otracker=footer_navlinks
+        - generic [ref=e1752]:
+          - generic [ref=e1754]: "Mail Us:"
+          - generic [ref=e1757]:
+            - paragraph [ref=e1758]: Flipkart Internet Private Limited,
+            - paragraph [ref=e1759]: Buildings Alyssa, Begonia &
+            - paragraph [ref=e1760]: Clove Embassy Tech Village,
+            - paragraph [ref=e1761]: Outer Ring Road, Devarabeesanahalli Village,
+            - paragraph [ref=e1762]: Bengaluru, 560103,
+            - paragraph [ref=e1763]: Karnataka, India
+          - generic [ref=e1764]: Social
+          - generic [ref=e1765]:
+            - link [ref=e1767] [cursor=pointer]:
+              - /url: https://www.facebook.com/flipkart
+              - img [ref=e1768] [cursor=pointer]
+            - link [ref=e1770] [cursor=pointer]:
+              - /url: https://www.twitter.com/flipkart
+              - img [ref=e1771] [cursor=pointer]
+            - link [ref=e1773] [cursor=pointer]:
+              - /url: https://www.youtube.com/flipkart
+              - img [ref=e1774] [cursor=pointer]
+            - link [ref=e1776] [cursor=pointer]:
+              - /url: https://www.instagram.com/flipkart
+              - img [ref=e1777] [cursor=pointer]
+        - generic [ref=e1779]:
+          - generic [ref=e1781]: "Registered Office Address:"
+          - generic [ref=e1784]:
+            - paragraph [ref=e1785]: Flipkart Internet Private Limited,
+            - paragraph [ref=e1786]: Buildings Alyssa, Begonia &
+            - paragraph [ref=e1787]: Clove Embassy Tech Village,
+            - paragraph [ref=e1788]: Outer Ring Road, Devarabeesanahalli Village,
+            - paragraph [ref=e1789]: Bengaluru, 560103,
+            - paragraph [ref=e1790]: Karnataka, India
+            - paragraph [ref=e1791]: "CIN : U51109KA2012PTC066107"
+            - paragraph [ref=e1792]:
+              - text: "Telephone:"
+              - link "044-45614700" [ref=e1793] [cursor=pointer]:
+                - /url: tel:044-45614700
+              - text: /
+              - link "044-67415800" [ref=e1794] [cursor=pointer]:
+                - /url: tel:044-67415800
+      - generic [ref=e1796]:
+        - generic [ref=e1797]:
+          - img [ref=e1798]
+          - link "Become a Seller" [ref=e1799] [cursor=pointer]:
+            - /url: https://seller.flipkart.com/?utm_source=fkwebsite&utm_medium=websitedirect
+            - generic [ref=e1800] [cursor=pointer]: Become a Seller
+        - generic [ref=e1801]:
+          - img [ref=e1802]
+          - link "Advertise" [ref=e1803] [cursor=pointer]:
+            - /url: https://brands.flipkart.com
+            - generic [ref=e1804] [cursor=pointer]: Advertise
+        - generic [ref=e1805]:
+          - img [ref=e1806]
+          - link "Gift Cards" [ref=e1807] [cursor=pointer]:
+            - /url: /the-gift-card-store?otracker=footer_navlinks
+            - generic [ref=e1808] [cursor=pointer]: Gift Cards
+        - generic [ref=e1809]:
+          - img [ref=e1810]
+          - link "Help Center" [ref=e1811] [cursor=pointer]:
+            - /url: /helpcentre?otracker=footer_navlinks
+            - generic [ref=e1812] [cursor=pointer]: Help Center
+        - generic [ref=e1813]:
+          - text: © 2007-2025
+          - generic [ref=e1814]: Flipkart.com
+        - img [ref=e1815]
+```

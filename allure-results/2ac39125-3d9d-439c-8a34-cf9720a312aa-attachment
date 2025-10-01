@@ -1,0 +1,388 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - generic [ref=e7]:
+    - generic [ref=e9]:
+      - link "Flipkart" [ref=e10] [cursor=pointer]:
+        - /url: /
+        - img "Flipkart" [ref=e11] [cursor=pointer]
+      - link "Explore Plus" [ref=e12] [cursor=pointer]:
+        - /url: /plus
+        - text: Explore
+        - generic [ref=e13] [cursor=pointer]: Plus
+        - img [ref=e14] [cursor=pointer]
+    - generic [ref=e17]:
+      - textbox "Search for products, brands and more" [ref=e19]: iPhone 14
+      - button [ref=e20] [cursor=pointer]:
+        - img [ref=e21] [cursor=pointer]
+    - link "Login" [ref=e29] [cursor=pointer]:
+      - /url: /account/login?ret=/search%3Fq%3DiPhone%2B14%26otracker%3Dsearch%26otracker1%3Dsearch%26marketplace%3DFLIPKART%26as-show%3Doff%26as%3Doff%26p%255B%255D%3Dfacets.brand%25255B%25255D%253DApple%26p%255B%255D%3Dfacets.discount_range_v1%25255B%25255D%253D30%252525%252Bor%252Bmore
+    - link "Become a Seller" [ref=e31] [cursor=pointer]:
+      - /url: https://seller.flipkart.com/sell-online/?utm_source=fkwebsite&utm_medium=websitedirect
+      - generic [ref=e32] [cursor=pointer]: Become a Seller
+    - generic [ref=e34] [cursor=pointer]:
+      - generic [ref=e37] [cursor=pointer]: More
+      - img [ref=e38] [cursor=pointer]
+    - link "Cart" [ref=e43] [cursor=pointer]:
+      - /url: /viewcart?exploreMode=true&preference=FLIPKART
+      - img [ref=e44] [cursor=pointer]
+      - generic [ref=e46] [cursor=pointer]: Cart
+  - generic [ref=e51]:
+    - generic [ref=e52] [cursor=pointer]:
+      - text: Electronics
+      - img [ref=e53] [cursor=pointer]
+    - generic [ref=e55] [cursor=pointer]:
+      - text: TVs & Appliances
+      - img [ref=e56] [cursor=pointer]
+    - generic [ref=e58] [cursor=pointer]:
+      - text: Men
+      - img [ref=e59] [cursor=pointer]
+    - generic [ref=e61] [cursor=pointer]:
+      - text: Women
+      - img [ref=e62] [cursor=pointer]
+    - generic [ref=e64] [cursor=pointer]:
+      - text: Baby & Kids
+      - img [ref=e65] [cursor=pointer]
+    - generic [ref=e67] [cursor=pointer]:
+      - text: Home & Furniture
+      - img [ref=e68] [cursor=pointer]
+    - generic [ref=e70] [cursor=pointer]:
+      - text: Sports, Books & More
+      - img [ref=e71] [cursor=pointer]
+    - link "Flights" [ref=e73] [cursor=pointer]:
+      - /url: /travel/flights?otracker=nmenu_Flights
+    - link "Offer Zone" [ref=e74] [cursor=pointer]:
+      - /url: /offers-list/top-deals?screen=dynamic&pk=themeViews%3DDT-OMU-A2%3ADT-OMU~widgetType%3DdealCard~contentType%3Dneo&otracker=nmenu_offer-zone
+  - generic [ref=e76]:
+    - generic [ref=e78]:
+      - generic [ref=e80]:
+        - generic [ref=e81]:
+          - generic [ref=e82]:
+            - generic [ref=e84]: Filters
+            - generic [ref=e86] [cursor=pointer]: Clear all
+          - generic [ref=e87]:
+            - generic [ref=e88]:
+              - generic [ref=e89] [cursor=pointer]:
+                - generic [ref=e90] [cursor=pointer]: ✕
+                - generic [ref=e91] [cursor=pointer]: Apple
+              - generic [ref=e92] [cursor=pointer]:
+                - generic [ref=e93] [cursor=pointer]: ✕
+                - generic [ref=e94] [cursor=pointer]: 30% or more
+            - generic [ref=e96] [cursor=pointer]: Show more
+        - generic [ref=e98]:
+          - generic [ref=e100]: CATEGORIES
+          - generic [ref=e102]:
+            - img [ref=e104] [cursor=pointer]
+            - link "Mobiles & Accessories" [ref=e106] [cursor=pointer]:
+              - /url: /mobiles-accessories/pr?sid=tyy&q=iPhone+14&p[]=facets.discount_range_v1%255B%255D%3D30%2525%2Bor%2Bmore&p[]=facets.brand%255B%255D%3DApple&otracker=categorytree
+          - generic [ref=e108]:
+            - img [ref=e110] [cursor=pointer]
+            - link "Mobiles" [ref=e112] [cursor=pointer]:
+              - /url: /mobiles/pr?sid=tyy,4io&q=iPhone+14&p[]=facets.discount_range_v1%255B%255D%3D30%2525%2Bor%2Bmore&p[]=facets.brand%255B%255D%3DApple&otracker=categorytree
+        - generic [ref=e114] [cursor=pointer]:
+          - generic [ref=e115] [cursor=pointer]: Network Type
+          - img [ref=e116] [cursor=pointer]
+        - generic [ref=e118]:
+          - generic [ref=e119] [cursor=pointer]:
+            - generic [ref=e120] [cursor=pointer]: Offers
+            - img [ref=e121] [cursor=pointer]
+          - generic [ref=e124]:
+            - generic [ref=e129] [cursor=pointer]: Special Price
+            - generic [ref=e134] [cursor=pointer]: Buy More, Save More
+            - generic [ref=e139] [cursor=pointer]: No Cost EMI
+        - generic [ref=e140]:
+          - generic [ref=e143]: Price
+          - generic [ref=e155]:
+            - generic [ref=e156]: .
+            - generic [ref=e157]: .
+            - generic [ref=e158]: .
+            - generic [ref=e159]: .
+            - generic [ref=e160]: .
+            - generic: .
+          - generic [ref=e161]:
+            - combobox [ref=e163]:
+              - option "Min" [selected]
+              - option "₹10000"
+              - option "₹15000"
+              - option "₹20000"
+              - option "₹30000"
+            - generic [ref=e164]: to
+            - combobox [ref=e166]:
+              - option "₹10000"
+              - option "₹15000"
+              - option "₹20000"
+              - option "₹30000"
+              - option "₹30000+" [selected]
+        - generic [ref=e167]:
+          - img [ref=e172] [cursor=pointer]
+          - generic [ref=e174] [cursor=pointer]: "?"
+        - generic [ref=e175]:
+          - generic [ref=e176] [cursor=pointer]:
+            - generic [ref=e177] [cursor=pointer]: Brand
+            - img [ref=e178] [cursor=pointer]
+          - generic [ref=e181]:
+            - generic [ref=e182] [cursor=pointer]:
+              - generic [ref=e183] [cursor=pointer]: ✕
+              - generic [ref=e185] [cursor=pointer]: Clear all
+            - generic [ref=e190] [cursor=pointer]: Apple
+            - generic [ref=e195] [cursor=pointer]: MOTOROLA
+            - generic [ref=e200] [cursor=pointer]: Infinix
+            - generic [ref=e205] [cursor=pointer]: POCO
+            - generic [ref=e210] [cursor=pointer]: realme
+            - generic [ref=e215] [cursor=pointer]: IAIR
+            - generic [ref=e220] [cursor=pointer]: Samsung
+            - generic [ref=e225] [cursor=pointer]: OnePlus
+            - generic [ref=e230] [cursor=pointer]: HOTLINE
+        - generic [ref=e231]:
+          - generic [ref=e232] [cursor=pointer]:
+            - generic [ref=e233] [cursor=pointer]: Availability
+            - img [ref=e234] [cursor=pointer]
+          - generic [ref=e242] [cursor=pointer]: Exclude Out of Stock
+        - generic [ref=e243]:
+          - generic [ref=e244] [cursor=pointer]:
+            - generic [ref=e245] [cursor=pointer]: Customer Ratings
+            - img [ref=e246] [cursor=pointer]
+          - generic [ref=e249]:
+            - generic [ref=e254] [cursor=pointer]: 4★ & above
+            - generic [ref=e259] [cursor=pointer]: 3★ & above
+        - generic [ref=e261] [cursor=pointer]:
+          - generic [ref=e262] [cursor=pointer]: GST Invoice Available
+          - img [ref=e263] [cursor=pointer]
+        - generic [ref=e266] [cursor=pointer]:
+          - generic [ref=e267] [cursor=pointer]: Internal Storage
+          - img [ref=e268] [cursor=pointer]
+        - generic [ref=e271] [cursor=pointer]:
+          - generic [ref=e272] [cursor=pointer]: Screen Size
+          - img [ref=e273] [cursor=pointer]
+        - generic [ref=e276] [cursor=pointer]:
+          - generic [ref=e277] [cursor=pointer]: Primary Camera
+          - img [ref=e278] [cursor=pointer]
+        - generic [ref=e281] [cursor=pointer]:
+          - generic [ref=e282] [cursor=pointer]: Secondary Camera
+          - img [ref=e283] [cursor=pointer]
+        - generic [ref=e286] [cursor=pointer]:
+          - generic [ref=e287] [cursor=pointer]: Processor Brand
+          - img [ref=e288] [cursor=pointer]
+        - generic [ref=e291] [cursor=pointer]:
+          - generic [ref=e292] [cursor=pointer]: Speciality
+          - img [ref=e293] [cursor=pointer]
+        - generic [ref=e296] [cursor=pointer]:
+          - generic [ref=e297] [cursor=pointer]: Resolution Type
+          - img [ref=e298] [cursor=pointer]
+        - generic [ref=e301] [cursor=pointer]:
+          - generic [ref=e302] [cursor=pointer]: Operating System
+          - img [ref=e303] [cursor=pointer]
+        - generic [ref=e306] [cursor=pointer]:
+          - generic [ref=e307] [cursor=pointer]: Sim Type
+          - img [ref=e308] [cursor=pointer]
+        - generic [ref=e311] [cursor=pointer]:
+          - generic [ref=e312] [cursor=pointer]: Features
+          - img [ref=e313] [cursor=pointer]
+        - generic [ref=e316] [cursor=pointer]:
+          - generic [ref=e317] [cursor=pointer]: Type
+          - img [ref=e318] [cursor=pointer]
+        - generic [ref=e321] [cursor=pointer]:
+          - generic [ref=e322] [cursor=pointer]: Number of Cores
+          - img [ref=e323] [cursor=pointer]
+        - generic [ref=e325]:
+          - generic [ref=e326] [cursor=pointer]:
+            - generic [ref=e327] [cursor=pointer]: Discount
+            - img [ref=e328] [cursor=pointer]
+          - generic [ref=e331]:
+            - generic [ref=e332] [cursor=pointer]:
+              - generic [ref=e333] [cursor=pointer]: ✕
+              - generic [ref=e335] [cursor=pointer]: Clear all
+            - generic [ref=e340] [cursor=pointer]: 30% or more
+            - generic [ref=e345] [cursor=pointer]: 20% or more
+            - generic [ref=e350] [cursor=pointer]: 10% or more
+            - generic [ref=e355] [cursor=pointer]: 50% or more
+            - generic [ref=e360] [cursor=pointer]: 40% or more
+        - generic [ref=e362] [cursor=pointer]:
+          - generic [ref=e363] [cursor=pointer]: Clock Speed
+          - img [ref=e364] [cursor=pointer]
+      - link "Need help? Help me decide Buying Guide" [ref=e367] [cursor=pointer]:
+        - /url: /buying-guide/mobiles?sid=tyy,4io&otracker=bg_from_browse_lhs
+        - generic [ref=e369] [cursor=pointer]: Need help?
+        - generic [ref=e370] [cursor=pointer]:
+          - generic [ref=e371] [cursor=pointer]: Help me decide
+          - img [ref=e372] [cursor=pointer]
+        - img "Buying Guide" [ref=e374] [cursor=pointer]
+    - generic [ref=e375]:
+      - generic [ref=e378]:
+        - generic [ref=e379]:
+          - generic [ref=e380]:
+            - link "Home" [ref=e381] [cursor=pointer]:
+              - /url: /
+            - img [ref=e382]
+          - generic [ref=e384]:
+            - link "Mobiles & Accessories" [ref=e385] [cursor=pointer]:
+              - /url: /mobiles-accessories/pr?sid=tyy&marketplace=FLIPKART
+            - img [ref=e386]
+          - link "Mobiles" [ref=e389] [cursor=pointer]:
+            - /url: /mobiles/pr?sid=tyy,4io&marketplace=FLIPKART
+        - generic [ref=e390]:
+          - text: Showing 1 – 1 of 1 results for "
+          - generic [ref=e391]: iPhone 14
+          - text: "\""
+        - generic [ref=e392]:
+          - generic [ref=e393]: Sort By
+          - generic [ref=e394]: Relevance
+          - generic [ref=e395] [cursor=pointer]: Popularity
+          - generic [ref=e396] [cursor=pointer]: Price -- Low to High
+          - generic [ref=e397] [cursor=pointer]: Price -- High to Low
+          - generic [ref=e398] [cursor=pointer]: Newest First
+      - link "Apple iPhone 6 (Gold, 128 GB) Coming Soon Add to Compare Apple iPhone 6 (Gold, 128 GB) 4.4 1,45,209 Ratings & 16,076 Reviews • 128 GB ROM • 11.94 cm (4.7 inch) Retina HD Display • 8MP Rear Camera | 1.2MP Front Camera • A8 Chip with 64-bit Architecture and M8 Motion Co-processor • 1 Year Manufacturer Warranty ₹49,999 ₹71,500 30% off" [ref=e403] [cursor=pointer]:
+        - /url: /apple-iphone-6-gold-128-gb/p/itmefjg7pf7fzhhr?pid=MOBEYHZ254METXXB&lid=LSTMOBEYHZ254METXXBCUCPSP&marketplace=FLIPKART&q=iPhone+14&store=tyy%2F4io&srno=s_1_1&otracker=search&otracker1=search&fm=Search&iid=d0c1b084-c82a-4960-8d64-ebb126188371.MOBEYHZ254METXXB.SEARCH&ppt=sp&ppn=sp&ssid=f9yjt6689c0000001759304949235&qH=d36118758fc7c034
+        - generic [ref=e404] [cursor=pointer]:
+          - generic [ref=e405] [cursor=pointer]:
+            - img "Apple iPhone 6 (Gold, 128 GB)" [ref=e408] [cursor=pointer]
+            - generic:
+              - generic: Coming Soon
+          - generic [ref=e415] [cursor=pointer]: Add to Compare
+          - img [ref=e418] [cursor=pointer]
+        - generic [ref=e420] [cursor=pointer]:
+          - generic [ref=e421] [cursor=pointer]:
+            - generic [ref=e422] [cursor=pointer]: Apple iPhone 6 (Gold, 128 GB)
+            - generic [ref=e423] [cursor=pointer]:
+              - generic [ref=e425] [cursor=pointer]:
+                - text: "4.4"
+                - img [ref=e426] [cursor=pointer]
+              - generic [ref=e428] [cursor=pointer]:
+                - generic [ref=e429] [cursor=pointer]: 1,45,209 Ratings
+                - generic [ref=e430] [cursor=pointer]: "&"
+                - generic [ref=e431] [cursor=pointer]: 16,076 Reviews
+            - list [ref=e433] [cursor=pointer]:
+              - listitem [ref=e434] [cursor=pointer]: • 128 GB ROM
+              - listitem [ref=e435] [cursor=pointer]: • 11.94 cm (4.7 inch) Retina HD Display
+              - listitem [ref=e436] [cursor=pointer]: • 8MP Rear Camera | 1.2MP Front Camera
+              - listitem [ref=e437] [cursor=pointer]: • A8 Chip with 64-bit Architecture and M8 Motion Co-processor
+              - listitem [ref=e438] [cursor=pointer]: • 1 Year Manufacturer Warranty
+          - generic [ref=e439] [cursor=pointer]:
+            - generic [ref=e441] [cursor=pointer]:
+              - generic [ref=e442] [cursor=pointer]: ₹49,999
+              - generic [ref=e443] [cursor=pointer]: ₹71,500
+              - generic [ref=e445] [cursor=pointer]: 30% off
+            - img [ref=e447] [cursor=pointer]
+      - generic [ref=e449]:
+        - generic [ref=e450]: Did you find what you were looking for?
+        - generic [ref=e451]:
+          - generic [ref=e452] [cursor=pointer]: "Yes"
+          - generic [ref=e453] [cursor=pointer]: "No"
+  - contentinfo [ref=e454]:
+    - generic [ref=e456]:
+      - generic [ref=e457]:
+        - generic [ref=e458]:
+          - generic [ref=e459]: ABOUT
+          - link "Contact Us" [ref=e460] [cursor=pointer]:
+            - /url: /helpcentre?otracker=footer_navlinks
+          - link "About Us" [ref=e461] [cursor=pointer]:
+            - /url: https://corporate.flipkart.net/corporate-home
+          - link "Careers" [ref=e462] [cursor=pointer]:
+            - /url: https://www.flipkartcareers.com/?otracker=footer_navlinks
+          - link "Flipkart Stories" [ref=e463] [cursor=pointer]:
+            - /url: http://stories.flipkart.com/?otracker=footer_navlinks
+          - link "Press" [ref=e464] [cursor=pointer]:
+            - /url: http://stories.flipkart.com/category/top-stories/news/
+          - link "Corporate Information" [ref=e465] [cursor=pointer]:
+            - /url: /corporate-information
+        - generic [ref=e466]:
+          - generic [ref=e467]: GROUP COMPANIES
+          - link "Myntra" [ref=e468] [cursor=pointer]:
+            - /url: https://www.myntra.com/
+          - link "Cleartrip" [ref=e469] [cursor=pointer]:
+            - /url: https://www.cleartrip.com/
+          - link "Shopsy" [ref=e470] [cursor=pointer]:
+            - /url: https://www.shopsy.in/
+        - generic [ref=e471]:
+          - generic [ref=e472]: HELP
+          - link "Payments" [ref=e473] [cursor=pointer]:
+            - /url: /pages/payments
+          - link "Shipping" [ref=e474] [cursor=pointer]:
+            - /url: /pages/shipping
+          - link "Cancellation & Returns" [ref=e475] [cursor=pointer]:
+            - /url: /helpcentre?catalog=55c9c6edb000002e002c1701&view=CATALOG
+          - link "FAQ" [ref=e476] [cursor=pointer]:
+            - /url: /helpcentre?catalog=55c9c8e2b0000023002c1702&view=CATALOG
+        - generic [ref=e477]:
+          - generic [ref=e478]: CONSUMER POLICY
+          - link "Cancellation & Returns" [ref=e479] [cursor=pointer]:
+            - /url: /pages/returnpolicy?otracker=footer_navlinks
+          - link "Terms Of Use" [ref=e480] [cursor=pointer]:
+            - /url: /pages/terms?otracker=footer_navlinks
+          - link "Security" [ref=e481] [cursor=pointer]:
+            - /url: /pages/paymentsecurity?otracker=footer_navlinks
+          - link "Privacy" [ref=e482] [cursor=pointer]:
+            - /url: /pages/privacypolicy?otracker=footer_navlinks
+          - link "Sitemap" [ref=e483] [cursor=pointer]:
+            - /url: /sitemap?otracker=footer_navlinks
+          - link "Grievance Redressal" [ref=e484] [cursor=pointer]:
+            - /url: /pages/grievance-redressal-mechanism?otracker=footer_navlinks
+          - link "EPR Compliance" [ref=e485] [cursor=pointer]:
+            - /url: /pages/ewaste-compliance-tnc?otracker=footer_navlinks
+        - generic [ref=e487]:
+          - generic [ref=e489]: "Mail Us:"
+          - generic [ref=e492]:
+            - paragraph [ref=e493]: Flipkart Internet Private Limited,
+            - paragraph [ref=e494]: Buildings Alyssa, Begonia &
+            - paragraph [ref=e495]: Clove Embassy Tech Village,
+            - paragraph [ref=e496]: Outer Ring Road, Devarabeesanahalli Village,
+            - paragraph [ref=e497]: Bengaluru, 560103,
+            - paragraph [ref=e498]: Karnataka, India
+          - generic [ref=e499]: Social
+          - generic [ref=e500]:
+            - link [ref=e502] [cursor=pointer]:
+              - /url: https://www.facebook.com/flipkart
+              - img [ref=e503] [cursor=pointer]
+            - link [ref=e505] [cursor=pointer]:
+              - /url: https://www.twitter.com/flipkart
+              - img [ref=e506] [cursor=pointer]
+            - link [ref=e508] [cursor=pointer]:
+              - /url: https://www.youtube.com/flipkart
+              - img [ref=e509] [cursor=pointer]
+            - link [ref=e511] [cursor=pointer]:
+              - /url: https://www.instagram.com/flipkart
+              - img [ref=e512] [cursor=pointer]
+        - generic [ref=e514]:
+          - generic [ref=e516]: "Registered Office Address:"
+          - generic [ref=e519]:
+            - paragraph [ref=e520]: Flipkart Internet Private Limited,
+            - paragraph [ref=e521]: Buildings Alyssa, Begonia &
+            - paragraph [ref=e522]: Clove Embassy Tech Village,
+            - paragraph [ref=e523]: Outer Ring Road, Devarabeesanahalli Village,
+            - paragraph [ref=e524]: Bengaluru, 560103,
+            - paragraph [ref=e525]: Karnataka, India
+            - paragraph [ref=e526]: "CIN : U51109KA2012PTC066107"
+            - paragraph [ref=e527]:
+              - text: "Telephone:"
+              - link "044-45614700" [ref=e528] [cursor=pointer]:
+                - /url: tel:044-45614700
+              - text: /
+              - link "044-67415800" [ref=e529] [cursor=pointer]:
+                - /url: tel:044-67415800
+      - generic [ref=e531]:
+        - generic [ref=e532]:
+          - img [ref=e533]
+          - link "Become a Seller" [ref=e534] [cursor=pointer]:
+            - /url: https://seller.flipkart.com/?utm_source=fkwebsite&utm_medium=websitedirect
+            - generic [ref=e535] [cursor=pointer]: Become a Seller
+        - generic [ref=e536]:
+          - img [ref=e537]
+          - link "Advertise" [ref=e538] [cursor=pointer]:
+            - /url: https://brands.flipkart.com
+            - generic [ref=e539] [cursor=pointer]: Advertise
+        - generic [ref=e540]:
+          - img [ref=e541]
+          - link "Gift Cards" [ref=e542] [cursor=pointer]:
+            - /url: /the-gift-card-store?otracker=footer_navlinks
+            - generic [ref=e543] [cursor=pointer]: Gift Cards
+        - generic [ref=e544]:
+          - img [ref=e545]
+          - link "Help Center" [ref=e546] [cursor=pointer]:
+            - /url: /helpcentre?otracker=footer_navlinks
+            - generic [ref=e547] [cursor=pointer]: Help Center
+        - generic [ref=e548]:
+          - text: © 2007-2025
+          - generic [ref=e549]: Flipkart.com
+        - img [ref=e550]
+```

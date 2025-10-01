@@ -1,0 +1,10 @@
+{
+  "products": [
+    {
+      "searchText": "iPhone 14",
+      "minPrice": 15000,
+      "brand": "Apple",
+      "minRating": 4
+    }
+  ]
+}
